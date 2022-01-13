@@ -18,6 +18,7 @@ The Quickstart Guide will get you going from there. For upgrade instructions or 
 
 ```
 wget https://get.helm.sh/helm-v3.4.1-linux-amd64.tar.gz
+wget https://github.com/helm/helm/releases/download/v3.7.2/helm-v3.7.2-linux-amd64.tar.gz.asc
 ```
 
 The terminal prints out a confirmation message when the download completes.
@@ -28,7 +29,9 @@ The terminal prints out a confirmation message when the download completes.
 
 ```
 tar xvf helm-v3.4.1-linux-amd64.tar.gz
+**wget **[https://get.helm.sh/helm-v3.7.2-linux-amd64.tar.gz](https://get.helm.sh/helm-v3.7.2-linux-amd64.tar.gz)
 ```
+[Linux 54bit binary](https://get.helm.sh/helm-v3.7.2-linux-amd64.tar.gz)
 
 The output displays four unpacked files.
 
