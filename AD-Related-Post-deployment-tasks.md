@@ -1,0 +1,1 @@
+[AKS-managed Azure Active Directory integration](https://docs.microsoft.com/en-us/azure/aks/managed-aad#before-you-begin)
