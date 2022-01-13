@@ -4,6 +4,9 @@ BASH
 `echo "source <(kubectl completion bash)" >> ~/.bashrc` # add autocomplete permanently to your bash shell.
 You can also use a shorthand alias for kubectl that also works with completion:
 
+kubectl get services --all-namespaces -o wide
+
+
 kubectl get pods --all-namespaces -o wide
 
 kubectl get pods --all-namespaces -o jsonpath='{range .items[*]}{"\n"}{.metadata.name}{":\t"}{range .spec.containers[*]}{.image}{", "}{end}{end}' |\
