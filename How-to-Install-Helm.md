@@ -25,6 +25,7 @@ The output displays four unpacked files.
 ```
 sudo mv linux-amd64/helm /usr/local/bin
 ```
+ sudo rm -rf /usr/local/bin/helm
 
 There will be no output if the command was executed correctly.
 
