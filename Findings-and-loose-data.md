@@ -9,3 +9,5 @@ crabcdsdevprfe4l4g5zqrc.azurecr.io
 https://kv-abcdsdev.vault.azure.net/secrets/openjdk-demo/be816099f9624f469e4c0096782cdfb1 https://kv-abcdsdev.vault.azure.net/secrets/openjdk-demo/ee5fff4af4d3451d8f5330d17e5427af
 https://kv-abcdsdev.vault.azure.net/secrets/openjdk-demo/be816099f9624f469e4c0096782cdfb1 
 https://kv-abcdsdev.vault.azure.net/secrets/openjdk-demo/ee5fff4af4d3451d8f5330d17e5427af
+
+Tiller/Helm needs to be installed the Nodes of the cluster
