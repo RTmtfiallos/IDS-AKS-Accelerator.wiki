@@ -88,8 +88,7 @@
 ## AKS Operations
 - Day One Operations
 - Day Two Operations
-- Standard Operating Procedures
-- Operations Runbooks
+* [Standard Operating Procedures](https://github.com/RTmtfiallos/ABC-AKS/wiki/SOPs)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
 - Cluster and workload CI/CD pipelines
