@@ -2,13 +2,13 @@
 - Project Charter & Engagement Scope
 
 - AKS Overview, High-level Design, & Diagrams
+
 - Guiding Principles & Best Practices
 	- Microsoft Cloud Adoption Framework for Azure
 	- AKS Secure Baseline Reference Architecture
 	- Well Architected Framework
 	- Enterprise-Scale
 	- IaC AKS Deployment
-
 
 - AKS Architecture
 	- Kubernetes
@@ -25,12 +25,17 @@
 		- Web Application Firewall (WAF)
 		- Azure Firewall
 		- SSL/TLS
+
 	- Load Balancing
+
 	- Ingress Controllers
 		- AGIC - App Gateway w/ WAF2
 		- NGINX
+
 	- Egress & Firewall
+
 	- Azure Container Registry
+
 	- Bastion
 	- Private & Public DNS
 	- Azure Private Link
