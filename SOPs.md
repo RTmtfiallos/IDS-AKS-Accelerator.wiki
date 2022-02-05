@@ -1,11 +1,16 @@
+# Standard Operating Procedures
 
-# Standard  Operation Procedures
-## How to set Default Kubernetes Namespace
+## Kubernetes
+
+##### How to set Default Kubernetes Namespace
 
 Kubernetes organizes all of its resources into namespaces. As an organizational unit, namespaces provide a means to apply separation of concern for resources used by different projects or teams, for example.
 
-By default, all resources are created in the `default` namespace, unless a namespace is specified. This is also true for all commands against your cluster. When a namespace is not specified in a kubectl command with the -n flag, Kubernetes will return results from resources in the default namespace.
+By default, all resources are created in the `default` namespace, unless a namespace is specified. This is also true for all commands against your cluster. When a namespace is not specified in a `kubectl `command with the`-n`flag, Kubernetes will return results from resources in the default namespace.
+
+##### Setting Default Namespace
+
+Namespace defaults are set in your cluster’s context configuration. We change the default you will need to use the `kubectl` `set-config` command and specify the name of the namespace want to be used as default.
 
 
-# Operations Runbooks
 ## Upgrading Kubernetes
