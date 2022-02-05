@@ -1,15 +1,12 @@
 ### AKS Design & Architecture
 - Project Charter & Engagement Scope
-
 - AKS Overview, High-level Design, & Diagrams
-
 - Guiding Principles & Best Practices
 	- Microsoft Cloud Adoption Framework for Azure
 	- AKS Secure Baseline Reference Architecture
 	- Well Architected Framework
 	- Enterprise-Scale
 	- IaC AKS Deployment
-
 - AKS Architecture
 	- Kubernetes
 	- Network Topology
@@ -25,17 +22,12 @@
 		- Web Application Firewall (WAF)
 		- Azure Firewall
 		- SSL/TLS
-
 	- Load Balancing
-
 	- Ingress Controllers
 		- AGIC - App Gateway w/ WAF2
 		- NGINX
-
 	- Egress & Firewall
-
 	- Azure Container Registry
-
 	- Bastion
 	- Private & Public DNS
 	- Azure Private Link
@@ -43,7 +35,7 @@
 	- Log Analytics & Monitoring
 	- Business Continuity
 		- Scalability
-		- Availability 
+		- Availability
 - Design Considerations
 	- Security
 	- Azure Costs
@@ -51,13 +43,10 @@
 	- Automation & CI/CD
 - Non-Functional Requirements
 - Low-level Solution Design
-
 ### AKS Configuration & Deployment
 - Prerequisites
 - RT-AKS Wizard/Configurator
 - Bicep & ARM Templates
-- 
-
 ## Kuberenetes Bootcamp
 - Concepts & Overview
 - Tools and utilities
@@ -68,8 +57,6 @@
 	- Azure CLI
 	- Powershell
 	- Azure Cloud Shell
-
-
 ### AKS Operations Guide
 - Day One Operations
 - Day Two Operations
@@ -81,9 +68,4 @@
 - Cluster health and metrics
 	- Monitoring & Alerting
 - Cost management and reporting
-
 - Recovery
-
-
-
-
