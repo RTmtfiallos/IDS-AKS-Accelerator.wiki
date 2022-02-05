@@ -1,6 +1,6 @@
 # Standard Operating Procedures
 
-## Kubernetes
+## Kubernetes 23
 
 ##### How to set Default Kubernetes Namespace
 
