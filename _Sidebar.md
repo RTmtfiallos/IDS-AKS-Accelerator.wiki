@@ -3,7 +3,7 @@
 ## Table of Contents
 <!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC:collapse=true&collapseText=Click to expand) -->
 <details>
-<summary>Click to expand</summary>
+<summary>Table of Contents</summary>
 
 ### AKS Design & Architecture
 
