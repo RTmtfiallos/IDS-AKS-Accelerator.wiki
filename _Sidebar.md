@@ -1,11 +1,10 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 
-- [Table of Contents](#table-of-contents)
-  - [AKS Design & Architecture](#aks-design--architecture)
-  - [AKS Configuration & Deployment](#aks-configuration--deployment)
-  - [Dremio Deployment](#dremio-deployment)
-  - [AKS Operations](#aks-operations)
+- [AKS Design & Architecture](#aks-design--architecture)
+- [AKS Configuration & Deployment](#aks-configuration--deployment)
+- [Dremio Deployment](#dremio-deployment)
+- [AKS Operations](#aks-operations)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
