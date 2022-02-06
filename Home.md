@@ -1,3 +1,17 @@
+[[link-text|http://example.com/pdfs/gollum.pdf]]
+
+<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC) -->
+toc will be generated here
+<!-- AUTO-GENERATED-CONTENT:END -->
+
+
+<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC) -->
+<details>
+
+<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC:collapse=true&collapseText=Click to expand) -->
+<details>
+<summary>Click to expand</summary>
+
 # Installing Dremio on Kubernetes
 
 You can follow these instructions to install Dremio in a Kubernetes cluster provisioned through a cloud provider or running in an on-premises environment. Supported cloud providers are Amazon Elastic Kubernetes Service (EKS), Google Kubernetes Engine (GKE), and Microsoft Azure Kubernetes Service (AKS).
