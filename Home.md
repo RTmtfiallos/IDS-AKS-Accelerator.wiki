@@ -1,6 +1,12 @@
 [[link-text|http://example.com/pdfs/gollum.pdf]]
 
-[[_TOC_]]
+<!-- AUTO-GENERATED-CONTENT:START (TOC) -->
+toc will be generated here
+<!-- AUTO-GENERATED-CONTENT:END -->
+
+<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC:collapse=true&collapseText=Click to expand) -->
+<details>
+<summary>Click to expand</summary>
 
 # Installing Dremio on Kubernetes
 
