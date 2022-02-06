@@ -1,5 +1,9 @@
+[[link-text|http://example.com/pdfs/gollum.pdf]]
+
+[[_TOC_]]
+
 # Installing Dremio on Kubernetes
-[[Security]]
+
 You can follow these instructions to install Dremio in a Kubernetes cluster provisioned through a cloud provider or running in an on-premises environment. Supported cloud providers are Amazon Elastic Kubernetes Service (EKS), Google Kubernetes Engine (GKE), and Microsoft Azure Kubernetes Service (AKS).
 
 If you are upgrading from the previous Helm chart for Dremio, please see the [Migrating Helm Chart Versions](https://github.com/dremio/dremio-cloud-tools/blob/master/charts/dremio_v2/docs/setup/Migrating-Helm-Chart-Versions.md) documentation.
