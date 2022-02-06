@@ -1,3 +1,14 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Deploy the AKS Cluster](#deploy-the-aks-cluster)
+  - [Steps](#steps)
+  - [Container registry note](#container-registry-note)
+    - [Next step](#next-step)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 # Deploy the AKS Cluster
 
 Now that the [hub-spoke network is provisioned](./04-networking.md), the next step in the [AKS secure Baseline reference implementation](./) is deploying the AKS cluster and its adjacent Azure resources.

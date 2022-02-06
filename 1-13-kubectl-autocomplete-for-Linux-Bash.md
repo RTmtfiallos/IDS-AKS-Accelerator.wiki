@@ -1,3 +1,38 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Get commands with basic output](#get-commands-with-basic-output)
+- [Describe commands with verbose output](#describe-commands-with-verbose-output)
+- [List Services Sorted by Name](#list-services-sorted-by-name)
+- [List pods Sorted by Restart Count](#list-pods-sorted-by-restart-count)
+- [List PersistentVolumes sorted by capacity](#list-persistentvolumes-sorted-by-capacity)
+- [Get the version label of all pods with label app=cassandra](#get-the-version-label-of-all-pods-with-label-appcassandra)
+- [Retrieve the value of a key with dots, e.g. 'ca.crt'](#retrieve-the-value-of-a-key-with-dots-eg-cacrt)
+- [Get all worker nodes (use a selector to exclude results that have a label](#get-all-worker-nodes-use-a-selector-to-exclude-results-that-have-a-label)
+- [named 'node-role.kubernetes.io/master')](#named-node-rolekubernetesiomaster)
+- [Get all running pods in the namespace](#get-all-running-pods-in-the-namespace)
+- [Get ExternalIPs of all nodes](#get-externalips-of-all-nodes)
+- [List Names of Pods that belong to Particular RC](#list-names-of-pods-that-belong-to-particular-rc)
+- ["jq" command useful for transformations that are too complex for jsonpath, it can be found at https://stedolan.github.io/jq/](#jq-command-useful-for-transformations-that-are-too-complex-for-jsonpath-it-can-be-found-at-httpsstedolangithubiojq)
+- [Show labels for all pods (or any other Kubernetes object that supports labelling)](#show-labels-for-all-pods-or-any-other-kubernetes-object-that-supports-labelling)
+- [Check which nodes are ready](#check-which-nodes-are-ready)
+- [Output decoded secrets without external tools](#output-decoded-secrets-without-external-tools)
+- [List all Secrets currently in use by a pod](#list-all-secrets-currently-in-use-by-a-pod)
+- [List all containerIDs of initContainer of all pods](#list-all-containerids-of-initcontainer-of-all-pods)
+- [Helpful when cleaning up stopped containers, while avoiding removal of initContainers.](#helpful-when-cleaning-up-stopped-containers-while-avoiding-removal-of-initcontainers)
+- [List Events sorted by timestamp](#list-events-sorted-by-timestamp)
+- [Compares the current state of the cluster against the state that the cluster would be in if the manifest was applied.](#compares-the-current-state-of-the-cluster-against-the-state-that-the-cluster-would-be-in-if-the-manifest-was-applied)
+- [Produce a period-delimited tree of all keys returned for nodes](#produce-a-period-delimited-tree-of-all-keys-returned-for-nodes)
+- [Helpful when locating a key within a complex nested JSON structure](#helpful-when-locating-a-key-within-a-complex-nested-json-structure)
+- [Produce a period-delimited tree of all keys returned for pods, etc](#produce-a-period-delimited-tree-of-all-keys-returned-for-pods-etc)
+- [Produce ENV for all pods, assuming you have a default container for the pods, default namespace and the `env` command is supported.](#produce-env-for-all-pods-assuming-you-have-a-default-container-for-the-pods-default-namespace-and-the-env-command-is-supported)
+- [Helpful when running any supported command across all pods, not just `env`](#helpful-when-running-any-supported-command-across-all-pods-not-just-env)
+- [Delete all pods matching the awk pattern1 or pattern2](#delete-all-pods-matching-the-awk-pattern1-or-pattern2)
+- [If a taint with that key and effect already exists, its value is replaced as specified.](#if-a-taint-with-that-key-and-effect-already-exists-its-value-is-replaced-as-specified)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Kubectl autocomplete
 BASH
 `source <(kubectl completion bash)` # setup autocomplete in bash into the current shell, bash-completion package should be installed first.

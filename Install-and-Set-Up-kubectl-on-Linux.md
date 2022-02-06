@@ -1,3 +1,11 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [and then add ~/.local/bin/kubectl to $PATH](#and-then-add-localbinkubectl-to-path)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Install kubectl on Linux
 The following methods exist for installing kubectl on Linux:
 

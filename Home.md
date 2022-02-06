@@ -1,3 +1,17 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Installing Dremio on Kubernetes](#installing-dremio-on-kubernetes)
+  - [Prerequisites](#prerequisites)
+  - [Procedure](#procedure)
+  - [What to do next](#what-to-do-next)
+    - [Getting the HTTP address for connecting to the Dremio UI](#getting-the-http-address-for-connecting-to-the-dremio-ui)
+    - [Getting the HTTP address for using ODBC or JDBC to connect from BI tools to Dremio](#getting-the-http-address-for-using-odbc-or-jdbc-to-connect-from-bi-tools-to-dremio)
+    - [Getting the HTTP address for using Apache Arrow Flight to connect from BI tools to Dremio](#getting-the-http-address-for-using-apache-arrow-flight-to-connect-from-bi-tools-to-dremio)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 [[link-text|http://example.com/pdfs/gollum.pdf]]
 
 <!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC) -->

@@ -1,3 +1,12 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+    - [Installing Helm on Ubuntu](#installing-helm-on-ubuntu)
+- [... and many more](#-and-many-more)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 ### Installing Helm on Ubuntu
 
 Initialize a Helm Chart Repository

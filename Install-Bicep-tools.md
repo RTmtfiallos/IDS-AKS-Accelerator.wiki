@@ -1,3 +1,19 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [VS Code and Bicep extension](#vs-code-and-bicep-extension)
+- [Deployment environment](#deployment-environment)
+- [Azure CLI](#azure-cli)
+- [Azure PowerShell](#azure-powershell)
+  - [Important](#important)
+- [Install manually](#install-manually)
+- [Linux (sh)](#linux-sh)
+  - [Windows](#windows)
+  - [Windows Installer](#windows-installer)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 Let's make sure your environment is set up for developing and deploying Bicep files.
 
 ## VS Code and Bicep extension
