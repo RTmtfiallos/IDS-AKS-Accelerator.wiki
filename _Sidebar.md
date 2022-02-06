@@ -4,6 +4,7 @@
 <!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC:collapse=true&collapseText=Click to expand) -->
 <details>
 <summary>Click to expand</summary>
+
 ### AKS Design & Architecture
 
 - Project Charter & Engagement Scope
