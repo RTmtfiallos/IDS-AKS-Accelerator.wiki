@@ -1,6 +1,5 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Configure client firewall rules for MCR](#configure-client-firewall-rules-for-mcr)
 - [Restrict access to a container registry using a service endpoint in an Azure virtual network](#restrict-access-to-a-container-registry-using-a-service-endpoint-in-an-azure-virtual-network)
