@@ -1,6 +1,5 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
 - [Table of Contents](#table-of-contents)
   - [AKS Design & Architecture](#aks-design--architecture)
@@ -11,11 +10,6 @@
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 <img align="right" width="50" height="50" src="https://boxboat.com/2019/10/01/quick-intro-to-aks/featured.svg">
-
-## Table of Contents
-<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC:collapse=true&collapseText=Click to expand) -->
-<details>
-<summary>Table of Contents</summary>
 
 ### AKS Design & Architecture
 
