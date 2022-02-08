@@ -1,17 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Installing Dremio on Kubernetes](#installing-dremio-on-kubernetes)
-  - [Prerequisites](#prerequisites)
-  - [Procedure](#procedure)
-  - [What to do next](#what-to-do-next)
-    - [Getting the HTTP address for connecting to the Dremio UI](#getting-the-http-address-for-connecting-to-the-dremio-ui)
-    - [Getting the HTTP address for using ODBC or JDBC to connect from BI tools to Dremio](#getting-the-http-address-for-using-odbc-or-jdbc-to-connect-from-bi-tools-to-dremio)
-    - [Getting the HTTP address for using Apache Arrow Flight to connect from BI tools to Dremio](#getting-the-http-address-for-using-apache-arrow-flight-to-connect-from-bi-tools-to-dremio)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-
 # Installing Dremio on Kubernetes
 
 You can follow these instructions to install Dremio in a Kubernetes cluster provisioned through a cloud provider or running in an on-premises environment. Supported cloud providers are Amazon Elastic Kubernetes Service (EKS), Google Kubernetes Engine (GKE), and Microsoft Azure Kubernetes Service (AKS).
