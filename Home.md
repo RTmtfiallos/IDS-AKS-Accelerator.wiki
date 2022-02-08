@@ -11,19 +11,6 @@
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
-[[link-text|http://example.com/pdfs/gollum.pdf]]
-
-<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC) -->
-toc will be generated here
-<!-- AUTO-GENERATED-CONTENT:END -->
-
-
-<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC) -->
-<details>
-
-<!-- ⛔️ MD-MAGIC-EXAMPLE:START (TOC:collapse=true&collapseText=Click to expand) -->
-<details>
-<summary>Click to expand</summary>
 
 # Installing Dremio on Kubernetes
 

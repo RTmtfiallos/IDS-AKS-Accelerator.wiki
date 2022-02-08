@@ -1,13 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [AKS Design & Architecture](#aks-design--architecture)
-- [AKS Configuration & Deployment](#aks-configuration--deployment)
-- [Dremio Deployment](#dremio-deployment)
-- [AKS Operations](#aks-operations)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 <img align="right" width="50" height="50" src="https://boxboat.com/2019/10/01/quick-intro-to-aks/featured.svg">
 
 ### AKS Design & Architecture
@@ -15,6 +5,7 @@
 - Project Charter & Engagement Scope
 - AKS Overview, High-level Design, & Diagrams
 - Guiding Principles & Best Practices
+  - [Azure Policy](https://)
   - Microsoft Cloud Adoption Framework for Azure
   - AKS Secure Baseline Reference Architecture
   - Well Architected Framework
@@ -105,6 +96,7 @@
 - [Standard Operating Procedures](https://github.com/RTmtfiallos/ABC-AKS/wiki/SOPs)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
+  - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscopehttps:/)
 - Cluster and workload CI/CD pipelines
 - Cluster health and metrics
   - Monitoring & Alerting
