@@ -41,13 +41,13 @@
 
 ### AKS Configuration & Deployment
 
-- Prerequisites
-- RT-AKS Wizard/Configurator
+- RT-AKS Deploy helper / Wizard
 - Bicep & ARM Templates
 - AKS Deployment
   - Deployment.sh
   - Post.sh
   - TLS.sh
+- 
 - Create Bastion Jump boxes (Windows & Linux)
   - kubectl
   - vi

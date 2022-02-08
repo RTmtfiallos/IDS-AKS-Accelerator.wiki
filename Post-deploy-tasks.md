@@ -1,26 +1,4 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Configure client firewall rules for MCR](#configure-client-firewall-rules-for-mcr)
-- [Restrict access to a container registry using a service endpoint in an Azure virtual network](#restrict-access-to-a-container-registry-using-a-service-endpoint-in-an-azure-virtual-network)
-- [Prerequisites](#prerequisites)
-- [Create a Docker-enabled virtual machine](#create-a-docker-enabled-virtual-machine)
-  - [Install Docker on the VM](#install-docker-on-the-vm)
-  - [Install the Azure CLI](#install-the-azure-cli)
-- [Configure network access for registry](#configure-network-access-for-registry)
-  - [Add a service endpoint to a subnet](#add-a-service-endpoint-to-a-subnet)
-  - [Change default network access to registry](#change-default-network-access-to-registry)
-  - [Add network rule to registry](#add-network-rule-to-registry)
-- [Verify access to the registry](#verify-access-to-the-registry)
-- [Restore default registry access](#restore-default-registry-access)
-  - [Remove network rules](#remove-network-rules)
-  - [Allow access](#allow-access)
-- [Clean up resources](#clean-up-resources)
-- [Next steps](#next-steps)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-Assorted things to do after the initial deploy.sh has been run successfully:
+# Assorted things to do after the initial deploy.sh has been run successfully:
 
 + Go to ACR via the portal, click connected regisitries, then click Enable registry endpoint to use connected registries
 
