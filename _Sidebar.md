@@ -5,7 +5,7 @@
 - Project Charter & Engagement Scope
 - AKS Overview, High-level Design, & Diagrams
 - Guiding Principles & Best Practices
-  - [Azure Policy](https://)
+  - [Azure Policy](azurepolicy.md)
   - Microsoft Cloud Adoption Framework for Azure
   - AKS Secure Baseline Reference Architecture
   - Well Architected Framework
