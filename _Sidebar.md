@@ -86,7 +86,7 @@
 - [Standard Operating Procedures](https://github.com/RTmtfiallos/ABC-AKS/wiki/SOPs)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
-  - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscopehttps:/)
+  - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscope)
 - Cluster and workload CI/CD pipelines
 - Cluster health and metrics
   - Monitoring & Alerting
