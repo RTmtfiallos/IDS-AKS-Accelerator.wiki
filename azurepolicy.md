@@ -43,11 +43,11 @@ PSRule for Azure is aligned to the [Azure Well-Architected Framework (WAF)][2].
 Tests called _rules_ check the configuration of Azure resources against WAF principles.
 Rules exist across five (5) WAF pillars:
 
-- Cost Optimization
-- Operational Excellence
-- Performance Efficiency
-- Reliability
-- Security
+>- Cost Optimization
+>- Operational Excellence
+>- Performance Efficiency
+>- Reliability
+>- Security
 
 To help you align your Infrastructure as Code (IaC) to WAF principles, PSRule for Azure includes documentation.
 Included are examples, references to WAF and product documentation.
