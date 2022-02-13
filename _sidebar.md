@@ -6,7 +6,8 @@
 
 - #### Guiding Principles & Best Practices
 
-  - [Azure Policy - PSRule for Azure](azurepolicy.md)
+  - [Azure Policy](Azure-Policy.md)
+  - [PSRule for Azure](PSRule-for-Azure.md)
   - Microsoft Cloud Adoption Framework for Azure
   - AKS Secure Baseline Reference Architecture
   - Well Architected Framework
