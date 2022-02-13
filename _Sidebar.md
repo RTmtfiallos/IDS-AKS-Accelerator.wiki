@@ -1,15 +1,21 @@
 <img align="right" width="50" height="50" src="https://boxboat.com/2019/10/01/quick-intro-to-aks/featured.svg">
 
 ### AKS Design & Architecture
+
 - #### AKS Overview, High-level Design, & Diagrams
+
 - #### Guiding Principles & Best Practices
+
   - [Azure Policy - PSRule for Azure](azurepolicy.md)
   - Microsoft Cloud Adoption Framework for Azure
   - AKS Secure Baseline Reference Architecture
   - Well Architected Framework
   - Enterprise-Scale
+  - Enterprise-Scale for AKS
   - IaC AKS Deployment
+
 - #### AKS Architecture
+
   - Azure Subscriptions & Resources
   - Kubernetes
   - Network Topology
@@ -37,7 +43,7 @@
   - Key Vault
   - Log Analytics & Monitoring
 
- - #### Non-Functional Requirements
+- #### Non-Functional Requirements
 
 ### AKS Configuration & Deployment
 
