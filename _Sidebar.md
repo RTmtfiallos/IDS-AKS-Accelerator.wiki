@@ -47,15 +47,13 @@
   - Deployment.sh
   - Post.sh
   - TLS.sh
-- 
+  
 - Create Bastion Jump boxes (Windows & Linux)
   - kubectl
   - vi
   - curl
   - wget
   - Azure CLI
-  - Powershell
-  - Azure Cloud Shell
   - Helm/Tiller
 - Review Security Baselines & Rules
 - Configure MS Defender
@@ -81,6 +79,7 @@
 
 ### AKS Operations
 
+- Tools & Utilities
 - Day One Operations
 - Day Two Operations
 - [Standard Operating Procedures](https://github.com/RTmtfiallos/ABC-AKS/wiki/SOPs)

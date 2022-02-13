@@ -1,13 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-
-- [Kubernetes](#kubernetes)
-        - [How to set Default Kubernetes Namespace](#how-to-set-default-kubernetes-namespace)
-        - [Setting Default Namespace](#setting-default-namespace)
-  - [Upgrading Kubernetes](#upgrading-kubernetes)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
 # Kubernetes
 
 ##### How to set Default Kubernetes Namespace
