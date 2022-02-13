@@ -1,15 +1,15 @@
-Bilgy
 # Azure Kubernetes Service
 
 Azure Kubernetes Service (AKS) simplifies deploying a managed Kubernetes cluster in Azure by offloading the operational overhead to Azure. As a hosted Kubernetes service, Azure handles critical tasks, like health monitoring and maintenance. Since Kubernetes masters are managed by Azure, you only manage and maintain the agent nodes. Thus, AKS is free; you only pay for the agent nodes within your clusters, not for the masters.  
 
 You can create an AKS cluster using:
+
 * [The Azure CLI](kubernetes-walkthrough.md)
 * [The Azure portal](kubernetes-walkthrough-portal.md)
 * [Azure PowerShell](kubernetes-walkthrough-powershell.md)
-* Using template-driven deployment options, like [Azure Resource Manager templates](kubernetes-walkthrough-rm-template.md), [Bicep](../azure-resource-manager/bicep/overview.md) and Terraform 
+* Using template-driven deployment options, like [Azure Resource Manager templates](kubernetes-walkthrough-rm-template.md), [Bicep](../azure-resource-manager/bicep/overview.md) and Terraform
 
-When you deploy an AKS cluster, the Kubernetes master and all nodes are deployed and configured for you. Advanced networking, Azure Active Directory (Azure AD) integration, monitoring, and other features can be configured during the deployment process. 
+When you deploy an AKS cluster, the Kubernetes master and all nodes are deployed and configured for you. Advanced networking, Azure Active Directory (Azure AD) integration, monitoring, and other features can be configured during the deployment process.
 
 For more information on Kubernetes basics, see [Kubernetes core concepts for AKS][concepts-clusters-workloads].
 
@@ -19,7 +19,8 @@ For more information on Kubernetes basics, see [Kubernetes core concepts for AKS
 ## Access, security, and monitoring
 
 For improved security and management, AKS lets you integrate with Azure AD to:
-* Use Kubernetes role-based access control (Kubernetes RBAC). 
+
+* Use Kubernetes role-based access control (Kubernetes RBAC).
 * Monitor the health of your cluster and resources.
 
 ### Identity and security management
@@ -39,6 +40,7 @@ To secure your AKS clusters, see [Integrate Azure Active Directory with AKS][aks
 ### Integrated logging and monitoring
 
 Azure Monitor for Container Health collects memory and processor performance metrics from containers, nodes, and controllers within your AKS cluster and deployed applications. You can review both container logs and [the Kubernetes master logs][aks-master-logs], which are:
+
 * Stored in an Azure Log Analytics workspace.
 * Available through the Azure portal, Azure CLI, or a REST endpoint.
 
@@ -77,7 +79,8 @@ For more information, see [Confidential computing nodes on AKS][conf-com-node].
 ### Storage volume support
 
 To support application workloads, you can mount static or dynamic storage volumes for persistent data. Depending on the number of connected pods expected to share the storage volumes, you can use storage backed by either:
-* Azure Disks for single pod access, or 
+
+* Azure Disks for single pod access, or
 * Azure Files for multiple, concurrent pod access.
 
 For more information, see [Storage options for applications in AKS][concepts-storage].
@@ -87,8 +90,9 @@ Get started with dynamic persistent volumes using [Azure Disks][azure-disk] or [
 ## Virtual networks and ingress
 
 An AKS cluster can be deployed into an existing virtual network. In this configuration, every pod in the cluster is assigned an IP address in the virtual network, and can directly communicate with:
-* Other pods in the cluster 
-* Other nodes in the virtual network. 
+
+* Other pods in the cluster
+* Other nodes in the virtual network.
 
 Pods can also connect to other services in a peered virtual network and to on-premises networks over ExpressRoute or site-to-site (S2S) VPN connections.  
 
@@ -104,17 +108,18 @@ To get started with ingress traffic, see [HTTP application routing][aks-http-rou
 
 ## Development tooling integration
 
-Kubernetes has a rich ecosystem of development and management tools that work seamlessly with AKS. These tools include Helm and the Kubernetes extension for Visual Studio Code. 
+Kubernetes has a rich ecosystem of development and management tools that work seamlessly with AKS. These tools include Helm and the Kubernetes extension for Visual Studio Code.
 
 Azure provides several tools that help streamline Kubernetes, such as DevOps Starter.  
 
 ### DevOps Starter
 
 DevOps Starter provides a simple solution for bringing existing code and Git repositories into Azure. DevOps Starter automatically:
-* Creates Azure resources (such as AKS); 
-* Configures a release pipeline in Azure DevOps Services that includes a build pipeline for CI; 
-* Sets up a release pipeline for CD; and, 
-* Generates an Azure Application Insights resource for monitoring. 
+
+* Creates Azure resources (such as AKS);
+* Configures a release pipeline in Azure DevOps Services that includes a build pipeline for CI;
+* Sets up a release pipeline for CD; and,
+* Generates an Azure Application Insights resource for monitoring.
 
 For more information, see [DevOps Starter][azure-devops].
 
