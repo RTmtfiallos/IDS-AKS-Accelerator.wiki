@@ -4,7 +4,18 @@
 
 - #### AKS Overview, High-level Design, & Diagrams
 
-- #### Guiding Principles & Best Practices
+  - [Azure Kubernetes Service](Azure-Kubernetes-Service.md)
+  - [Kubernetes core concepts for AKS](concepts-clusters-workloads.md)
+  - [Best practices for authentication and authorization in AKS](operator-best-practices-identity.md)
+  - [Quotas, virtual machine size restrictions, and region availability in AKS](quotas-skus-regions.md)
+  - [Access and identity options for AKS](concepts-identity.md)
+  - [Security concepts for applications and clusters in](concepts-security.md)
+  - [Network concepts for applications in AKS](concepts-network.md)
+  - [Storage options for applications in](concepts-storage.md)
+  - [Network concepts for applications in](concepts-scale.md)
+  - [Azure Kubernetes Service Diagnostics](concepts-diagnostics.md)
+
+- #### Frameworks, Reference Architecures, & Best Practices
 
   - [Azure Policy](Azure-Policy.md)
   - [PSRule for Azure](PSRule-for-Azure.md)
@@ -14,6 +25,17 @@
   - Enterprise-Scale
   - Enterprise-Scale for AKS
   - IaC AKS Deployment
+  - [Best practices for cluster isolation](operator-best-practices-cluster-isolation.md)
+  - [Best practices for basic scheduler features](operator-best-practices-scheduler.md)
+  - [Best practices for advanced scheduler features](operator-best-practices-advanced-scheduler.md)
+  - [Best practices for authentication and authorization](operator-best-practices-identity.md)
+  - [Best practices for cluster security and upgrades](operator-best-practices-cluster-security.md)
+  - [Best practices for container image management and security](operator-best-practices-container-image-management.md)
+  - [Best practices for pod security](developer-best-practices-pod-security.md)
+  - [Best practices for network connectivity](operator-best-practices-network.md)
+  - [Best practices for storage and backups](operator-best-practices-storage.md)
+  - [Best practices for business continuity and disaster recovery](operator-best-practices-multi-region.md)
+
 
 - #### AKS Architecture
 
@@ -25,7 +47,8 @@
     - AAD
     - East-West
     - North-South
-    - Defender
+    - AppArmor
+    - Defender for containers
     - ACR
     - Container Images
     - Application Gateways
@@ -51,11 +74,12 @@
 - RT-AKS Deploy helper / Wizard
 - Bicep & ARM Templates
 - AKS Deployment
+
   - Deployment.sh
   - Post.sh
   - TLS.sh
-  
 - Create Bastion Jump boxes (Windows & Linux)
+
   - kubectl
   - vi
   - curl
