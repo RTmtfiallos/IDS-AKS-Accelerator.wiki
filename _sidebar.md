@@ -14,13 +14,12 @@
   - [Storage options for applications in](concepts-storage)
   - [Network concepts for applications in](concepts-scale)
   - [Azure Kubernetes Service Diagnostics](concepts-diagnostics)
-
 - #### Frameworks, Reference Architecures, & Best Practices
 
   - [Azure Policy](Azure-Policy)
   - [PSRule for Azure](PSRule-for-Azure)
-  - Microsoft Cloud Adoption Framework for Azure
-  - AKS Secure Baseline Reference Architecture
+  - [Microsoft Cloud Adoption Framework for Azure](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/https:/)
+  - [AKS Secure Baseline Reference Architecture](secure-baseline-aks-content)
   - Well Architected Framework
   - Enterprise-Scale
   - Enterprise-Scale for AKS
@@ -35,39 +34,8 @@
   - [Best practices for network connectivity](operator-best-practices-network)
   - [Best practices for storage and backups](operator-best-practices-storage)
   - [Best practices for business continuity and disaster recovery](operator-best-practices-multi-region)
-
-
-- #### AKS Architecture
-
-  - Azure Subscriptions & Resources
-  - Kubernetes
-  - Network Topology
-  - Security
-    - RBAC
-    - AAD
-    - East-West
-    - North-South
-    - AppArmor
-    - Defender for containers
-    - ACR
-    - Container Images
-    - Application Gateways
-    - Web Application Firewall (WAF)
-    - Azure Firewall
-    - SSL/TLS
-  - Load Balancing
-  - Ingress Controllers
-    - AGIC - App Gateway w/ WAF2
-    - NGINX
-  - Egress & Firewall
-  - Azure Container Registry
-  - Bastion
-  - Private & Public DNS
-  - Azure Private Link
-  - Key Vault
-  - Log Analytics & Monitoring
-
 - #### Non-Functional Requirements
+- #### Visio Diagram
 
 ### AKS Configuration & Deployment
 
