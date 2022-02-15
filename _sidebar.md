@@ -4,7 +4,7 @@
 
 - #### AKS Overview, High-level Design, & Diagrams
 
-  - [Azure Kubernetes Service](/Azure-Kubernetes-Service)
+  - [Azure Kubernetes Service](Azure-Kubernetes-Service)
   - [Kubernetes core concepts for AKS](concepts-clusters-workloads.md)
   - [Best practices for authentication and authorization in AKS](operator-best-practices-identity.md)
   - [Quotas, virtual machine size restrictions, and region availability in AKS](quotas-skus-regions.md)
