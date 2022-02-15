@@ -5,15 +5,15 @@
 - #### AKS Overview, High-level Design, & Diagrams
 
   - [Azure Kubernetes Service](Azure-Kubernetes-Service)
-  - [Kubernetes core concepts for AKS](concepts-clusters-workloads.md)
-  - [Best practices for authentication and authorization in AKS](operator-best-practices-identity.md)
-  - [Quotas, virtual machine size restrictions, and region availability in AKS](quotas-skus-regions.md)
-  - [Access and identity options for AKS](concepts-identity.md)
-  - [Security concepts for applications and clusters in](concepts-security.md)
-  - [Network concepts for applications in AKS](concepts-network.md)
-  - [Storage options for applications in](concepts-storage.md)
-  - [Network concepts for applications in](concepts-scale.md)
-  - [Azure Kubernetes Service Diagnostics](concepts-diagnostics.md)
+  - [Kubernetes core concepts for AKS](concepts-clusters-workloads)
+  - [Best practices for authentication and authorization in AKS](operator-best-practices-identity)
+  - [Quotas, virtual machine size restrictions, and region availability in AKS](quotas-skus-regions)
+  - [Access and identity options for AKS](concepts-identity)
+  - [Security concepts for applications and clusters in](concepts-security)
+  - [Network concepts for applications in AKS](concepts-network)
+  - [Storage options for applications in](concepts-storage)
+  - [Network concepts for applications in](concepts-scale)
+  - [Azure Kubernetes Service Diagnostics](concepts-diagnostics)
 
 - #### Frameworks, Reference Architecures, & Best Practices
 
