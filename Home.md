@@ -21,7 +21,7 @@ To manage a Kubernetes cluster, use the Kubernetes command-line client, [kubectl
    az aks get-credentials --resource-group myResourceGroup --name myAKSCluster
    ```
 3. Verify the connection to your cluster using the [kubectl get](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#get) command. This command returns a list of the cluster nodes.
-   **Azure CLI**Copy
+   **Azure CLI**
 
    Try It
 
@@ -31,7 +31,7 @@ To manage a Kubernetes cluster, use the Kubernetes command-line client, [kubectl
 
    Output shows the single node created in the previous steps. Make sure the node status is *Ready* :
 
-   **Output**Copy
+   **Output**
 
    ```
    NAME                       STATUS   ROLES   AGE     VERSION
