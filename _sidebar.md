@@ -20,10 +20,9 @@
   - [PSRule for Azure](PSRule-for-Azure)
   - [Microsoft Cloud Adoption Framework for Azure](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/https:/)
   - [AKS Secure Baseline Reference Architecture](secure-baseline-aks-content)
-  - Well Architected Framework
-  - Enterprise-Scale
-  - Enterprise-Scale for AKS
-  - IaC AKS Deployment
+  - [Well Architected Framework](https://docs.microsoft.com/en-us/azure/architecture/framework/https:/)
+  - [Enterprise-Scale](https://github.com/Azure/Enterprise-Scalehttps:/)
+  - [Enterprise-Scale for AKS](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/enterprise-scale-landing-zone)
   - [Best practices for cluster isolation](operator-best-practices-cluster-isolation)
   - [Best practices for basic scheduler features](operator-best-practices-scheduler)
   - [Best practices for advanced scheduler features](operator-best-practices-advanced-scheduler)
