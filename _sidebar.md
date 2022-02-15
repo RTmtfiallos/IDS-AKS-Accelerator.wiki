@@ -17,24 +17,24 @@
 
 - #### Frameworks, Reference Architecures, & Best Practices
 
-  - [Azure Policy](Azure-Policy.md)
-  - [PSRule for Azure](PSRule-for-Azure.md)
+  - [Azure Policy](Azure-Policy)
+  - [PSRule for Azure](PSRule-for-Azure)
   - Microsoft Cloud Adoption Framework for Azure
   - AKS Secure Baseline Reference Architecture
   - Well Architected Framework
   - Enterprise-Scale
   - Enterprise-Scale for AKS
   - IaC AKS Deployment
-  - [Best practices for cluster isolation](operator-best-practices-cluster-isolation.md)
-  - [Best practices for basic scheduler features](operator-best-practices-scheduler.md)
-  - [Best practices for advanced scheduler features](operator-best-practices-advanced-scheduler.md)
-  - [Best practices for authentication and authorization](operator-best-practices-identity.md)
-  - [Best practices for cluster security and upgrades](operator-best-practices-cluster-security.md)
-  - [Best practices for container image management and security](operator-best-practices-container-image-management.md)
-  - [Best practices for pod security](developer-best-practices-pod-security.md)
-  - [Best practices for network connectivity](operator-best-practices-network.md)
-  - [Best practices for storage and backups](operator-best-practices-storage.md)
-  - [Best practices for business continuity and disaster recovery](operator-best-practices-multi-region.md)
+  - [Best practices for cluster isolation](operator-best-practices-cluster-isolation)
+  - [Best practices for basic scheduler features](operator-best-practices-scheduler)
+  - [Best practices for advanced scheduler features](operator-best-practices-advanced-scheduler)
+  - [Best practices for authentication and authorization](operator-best-practices-identity)
+  - [Best practices for cluster security and upgrades](operator-best-practices-cluster-security)
+  - [Best practices for container image management and security](operator-best-practices-container-image-management)
+  - [Best practices for pod security](developer-best-practices-pod-security)
+  - [Best practices for network connectivity](operator-best-practices-network)
+  - [Best practices for storage and backups](operator-best-practices-storage)
+  - [Best practices for business continuity and disaster recovery](operator-best-practices-multi-region)
 
 
 - #### AKS Architecture
