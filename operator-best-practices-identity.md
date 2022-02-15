@@ -1,14 +1,3 @@
----
-title: Best practices for managing identity
-titleSuffix: Azure Kubernetes Service
-description: Learn the cluster operator best practices for how to manage authentication and authorization for clusters in Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: conceptual
-ms.date: 03/09/2021
-ms.author: jpalma
-author: palma21
----
-
 # Best practices for authentication and authorization in Azure Kubernetes Service (AKS)
 
 As you deploy and maintain clusters in Azure Kubernetes Service (AKS), you implement ways to manage access to resources and services. Without these controls:
@@ -17,8 +6,6 @@ As you deploy and maintain clusters in Azure Kubernetes Service (AKS), you imple
 
 This best practices article focuses on how a cluster operator can manage access and identity for AKS clusters. In this article, you learn how to:
 
-> [!div class="checklist"]
->
 > * Authenticate AKS cluster users with Azure Active Directory.
 > * Control access to resources with Kubernetes role-based access control (Kubernetes RBAC).
 > * Use Azure RBAC to granularly control access to the AKS resource, the Kubernetes API at scale, and the `kubeconfig`.
