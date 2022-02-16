@@ -4,9 +4,13 @@
 
 - #### AKS Overview, High-level Design, & Diagrams
 
-  - [Azure Kubernetes Service](Azure-Kubernetes-Service)
-  - [Kubernetes core concepts for AKS](concepts-clusters-workloads)
-  - [Quotas, virtual machine size restrictions, and region availability in AKS](quotas-skus-regions)
+  - [Azure Kubernetes Service](https://docs.microsoft.com/en-us/azure/aks/intro-kubernetes)
+  - [Core concepts for AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-clusters-workloads)
+  - [Quotas, virtual machine size restrictions, and region availability in AKS](https://docs.microsoft.com/en-us/azure/aks/quotas-skus-regions)
+  - [Secure Baseline](https://docs.microsoft.com/en-us/security/benchmark/azure/baselines/aks-security-baseline?context=/azure/aks/context/aks-context)
+  - [Container Security](https://docs.microsoft.com/en-us/azure/aks/concepts-security)
+  - [Security controls by Azure Policy](https://docs.microsoft.com/en-us/azure/aks/concepts-security)
+  - [Security hardening in host OS](https://docs.microsoft.com/en-us/azure/aks/security-hardened-vm-host-image)
   - [Access and identity options for AKS](concepts-identity)
   - [Security concepts for applications and clusters in AKS](concepts-security)
   - [Network concepts for applications in AKS](concepts-network)
