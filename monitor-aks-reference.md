@@ -1,12 +1,3 @@
----
-title: Monitoring AKS data reference
-description: Important reference material needed when you monitor AKS 
-ms.service: container-service
-ms.custom: subject-monitoring
-ms.date: 07/29/2021
-ms.topic: reference
----
-
 # Monitoring AKS data reference
 
 See [Monitoring AKS](monitor-aks.md) for details on collecting and analyzing monitoring data for AKS.
@@ -93,5 +84,4 @@ For more information on the schema of Activity Log entries, see [Activity  Log s
 
 ## See also
 
-- See [Monitoring Azure AKS](monitor-aks.md) for a description of monitoring Azure AKS.
-- See [Monitoring Azure resources with Azure Monitor](../azure-monitor/essentials/monitor-azure-resource.md) for details on monitoring Azure resources.
+- See [Monitoring Azure AKS](monitor-aks) for a description of monitoring Azure AKS.
