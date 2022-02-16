@@ -6,7 +6,6 @@
 4. Open Cloud Shell in the Azure portal (BASH)
 5. Drag-and-Drop `deployment.sh` onto the Cloud Shell window to transfer it
 6. From Cloud Shell type the following:
-
    ```
    bash ./deployment.sh
    ```
