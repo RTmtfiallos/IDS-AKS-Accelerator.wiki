@@ -10,4 +10,8 @@
    ```
    bash ./deployment.sh
    ```
-7. Monitor the deployment from the resource group that is created via the Azure portal
+7. It will show as Running...
+   
+   ![](assets/20220216_054324_running.png)
+
+8. Monitor the deployment from the resource group that is created via the Azure portal
