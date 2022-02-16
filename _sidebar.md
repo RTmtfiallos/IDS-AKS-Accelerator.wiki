@@ -80,7 +80,7 @@
     - [Container registry connectivity](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-container-registry)
   - [Common Issues](https://docs.microsoft.com/en-us/azure/aks/troubleshooting)
   - [Troubleshooting Linux Performance](troubleshoot-linux)
-  - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](ssh)
+  - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](https://docs.microsoft.com/en-us/azure/aks/ssh)
   - [AKS - Periscope](https://github.com/RTmtfiallos/aks-periscope)
   - [View the kubelet logs](kubelet-logs)
   - [View the Kubernetes master node logs](monitor-aks-reference)
