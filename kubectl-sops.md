@@ -8,6 +8,7 @@ Namespace defaults are set in your cluster’s context configuration. We change 
 kubectl config set-context --current --namespace=NAMESPACE
 ```
 
+<BR>
 
 ## Updating Deployments
 

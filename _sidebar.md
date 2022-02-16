@@ -16,7 +16,6 @@
   - [Storage options for applications in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-storage)
   - [Scale concepts in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-scale)
   - [Node auto repair](https://docs.microsoft.com/en-us/azure/aks/concepts-scale)
-  
 - #### Frameworks, Reference Architecures, & Best Practices
 
   - [Azure Policy](https://docs.microsoft.com/en-us/azure/aks/policy-reference)
@@ -75,6 +74,9 @@
 - Standard Operating Procedures
   - [kubectl](kubectl-sops)
   - [Cluster Operations](cluster-operations-sops)
+  - [Security and authentication](security-authentication-sops)
+  - [Access a private cluster remotely](https://docs.microsoft.com/en-us/azure/aks/command-invoke)
+  - [Monitoring and logging](monitoring-logging-sops)
 - [Patching and Upgrade guidance](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-upgrade-practices)
 - Troubleshooting
   - [Triage practices](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-practices)
