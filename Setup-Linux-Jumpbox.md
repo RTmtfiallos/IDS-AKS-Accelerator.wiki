@@ -1,110 +1,129 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+## Configure the Linux Jumpbox
 
-- [and then add ~/.local/bin/kubectl to $PATH](#and-then-add-localbinkubectl-to-path)
+To manage a Kubernetes cluster, use the Kubernetes command-line client, [kubectl](https://kubernetes.io/docs/user-guide/kubectl/). `kubectl` is already installed if you use Azure Cloud Shell.
 
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+1. **Install Azure CLI**
 
-1. Install Helm 3.7.2
-curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
+    The Azure CLI team maintains a script to run all installation commands in one step. This script is downloaded via curl and piped directly to bash to install the CLI.
 
-2 Update packer
-sudo apt-get update
-sudo apt-get install azure-cli
+    **Bash**
 
-2 Install Azure CLI
-Update
-The CLI provides an in-tool command to update to the latest version:
+   ```
+   curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
+   ```
 
-Azure CLI
-`az upgrade`
+2. Install `kubectl` locally using the [az aks install-cli](https://docs.microsoft.com/en-us/cli/azure/aks#az-aks-install-cli) command:
 
-You can also use apt-get upgrade to update the CLI package.
+   **Azure CLI**
 
-You can also update and upgrade apt-get as sudo at the same time with this command:
-sudo apt-get update && sudo apt-get upgrade
+   ```
+   az aks install-cli
+   ```
 
-This command upgrades all of the installed packages on your system that have not had a dependency change. To upgrade the CLI only, use apt-get install.
-Sudo apt-get update && sudo apt-get install --only-upgrade -y azure-cli
+   **Bash**
 
-3 **Install Bicep**
+   ```
+   curl -LO https://dl.k8s.io/release/v1.23.0/bin/linux/amd64/kubectl
 
-Azure CLI
+   sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
 
+   kubectl version --client
+   ```
 
-You now have everything you need to deploy and decompile Bicep files. Azure CLI will automatically install the Bicep CLI when a command is executed that needs it.
+3. Configure `kubectl` to connect to your Kubernetes cluster using the [az aks get-credentials](https://docs.microsoft.com/en-us/cli/azure/aks#az-aks-get-credentials) command. The following command:
 
-To manually start the Bicep CLI installation, use:
+   * Downloads credentials and configures the Kubernetes CLI to use them.
+   * Uses `~/.kube/config`, the default location for the [Kubernetes configuration file](https://kubernetes.io/docs/concepts/configuration/organize-cluster-access-kubeconfig/). Specify a different location for your Kubernetes configuration file using*--file* .
 
-Azure CLI
+   **Azure CLI**
 
-Copy
-az bicep install
-To upgrade to the latest version, use:
+   ```
+   az aks get-credentials --resource-group myResourceGroup --name myAKSCluster
+   ```
 
-Azure CLI
+4. Verify the connection to your cluster using the [kubectl get](https://kubernetes.io/docs/reference/generated/kubectl/kubectl-commands#get) command. This command returns a list of the cluster nodes.
+   
+   **Azure CLI/Bash**
+   ```
+   kubectl get nodes
+   ```
 
-Copy
-az bicep upgrade
-To validate the install, use:
+   Output shows the single node created in the previous steps. Make sure the node status is *Ready* :
 
-Azure CLI
+   **Output**
 
-Copy
-az bicep version
-For more commands, see Bicep CLI.
+   ```
+   NAME                       STATUS   ROLES   AGE     VERSION
+   aks-nodepool1-31718369-0   Ready    agent   6m44s   v1.12.8
+   ```
 
+5. Update your systems and apt repos
+   
+    **Bash**
 
-4 install kubectl & kubelogin
+   ```
+   sudo apt-get update
+   Install the newest versions of all packages currently installed
+   
+   sudo apt-get upgrade
+   ```
 
+6. Install wget
 
-5
-Install kubectl on Linux
-The following methods exist for installing kubectl on Linux:
+   **Bash**
 
-Install kubectl binary with curl on Linux
-Install using native package management
-Install using other package management
-Install kubectl binary with curl on Linux
-Download the latest release with the command:
-
-curl -LO "https://dl.k8s.io/release/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl"
-Note:
-To download a specific version, replace the $(curl -L -s https://dl.k8s.io/release/stable.txt) portion of the command with the specific version.
-
-For example, to download version v1.23.0 on Linux, type:
-
-curl -LO https://dl.k8s.io/release/v1.23.0/bin/linux/amd64/kubectl
-Validate the binary (optional)
-
-Download the kubectl checksum file:
-
-curl -LO "https://dl.k8s.io/$(curl -L -s https://dl.k8s.io/release/stable.txt)/bin/linux/amd64/kubectl.sha256"
-Validate the kubectl binary against the checksum file:
-
-echo "$(<kubectl.sha256)  kubectl" | sha256sum --check
-If valid, the output is:
-
-kubectl: OK
-If the check fails, sha256 exits with nonzero status and prints output similar to:
-
-kubectl: FAILED
-sha256sum: WARNING: 1 computed checksum did NOT match
-Note: Download the same version of the binary and checksum.
-Install kubectl
-
-sudo install -o root -g root -m 0755 kubectl /usr/local/bin/kubectl
-Note:
-If you do not have root access on the target system, you can still install kubectl to the ~/.local/bin directory:
-
-chmod +x kubectl
-mkdir -p ~/.local/bin/kubectl
-mv ./kubectl ~/.local/bin/kubectl
-# and then add ~/.local/bin/kubectl to $PATH
-Test to ensure the version you installed is up-to-date:
-
-kubectl version --client
+   ```
+   sudo apt-get install wget
+   ```
 
 
+7. Install Helm 3.7.2
+   
+   1. Download the latest version of Helm using the following command:
+      
+      **Bash**
 
-Install Docker
+      ```
+      wget https://get.helm.sh/helm-v3.4.1-linux-amd64.tar.gz
+      ```
+   2. Next, unpack the Helm file using the Linux tar command:
+
+      **Bash**
+
+      ```
+      tar xvf helm-v3.4.1-linux-amd64.tar.gz
+      ```
+   3. Move the linux-amd64/helm file to the /usr/local/bin directory:
+      
+      **Bash**
+
+      ```
+      sudo mv linux-amd64/helm /usr/local/bin
+      ```
+      There will be no output if the command was executed correctly.
+
+   4. Remove the downloaded file using the command:
+
+      **Bash**
+
+      ```
+      rm helm-v3.4.1-linux-amd64.tar.gz
+      ```
+   5. Remove the linux-amd64 directory to clean up space by running:
+      
+      **Bash**
+
+      ```
+      rm -rf linux-amd64
+      ```
+      There is no output if the process completes successfully.
+
+   6. Remove the linux-amd64 directory to clean up space by running:
+      
+      **Bash**
+
+      ```
+      helm version
+      ```
+      The terminal prints out the version number of the software, as well as the release numbers of GitCommit, GitTreeState, and GoVersion.
+8. 
