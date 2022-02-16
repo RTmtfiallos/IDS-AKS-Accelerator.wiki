@@ -45,7 +45,7 @@
 
 - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
 - [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
-- [AKS Deployment Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
+- AKS Deployment
 
   - [Deployment.sh](Deployment.sh)
   - [ACR Related Post Deployment Tasks
