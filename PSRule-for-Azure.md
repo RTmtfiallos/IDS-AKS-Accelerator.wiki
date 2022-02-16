@@ -1,6 +1,6 @@
 ## Azure Policy - PSRule for Azure
 
-Link to MS Site for details on every Pillar, resource, and rules that I have embedded into the build process, check-in process, as well as ongoing schedule validations.
+Link to MS Site for details on every Pillar, resource, and rules that are embedded into the build process, check-in process, as well as ongoing scheduled validations.
 
 ### [PSRule for Azure Reference](https://azure.github.io/PSRule.Rules.Azure/en/rules/module/)
 
