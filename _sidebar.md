@@ -80,6 +80,7 @@
   - [View the kubelet logs](kubelet-logs)
   - [View the Kubernetes master node logs](monitor-aks-reference)
 - Cluster health and metrics
+  - [Configure Monitoring](monitor-aks)
   - Monitoring & Alerting
 - Cost management and reporting
 - Recovery
