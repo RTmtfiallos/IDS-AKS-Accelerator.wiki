@@ -1,13 +1,3 @@
----
-title: Best practices for network resources
-titleSuffix: Azure Kubernetes Service
-description: Learn the cluster operator best practices for virtual network resources and connectivity in Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: conceptual
-ms.date: 03/10/2021
-
----
-
 # Best practices for network connectivity and security in Azure Kubernetes Service (AKS)
 
 As you create and manage clusters in Azure Kubernetes Service (AKS), you provide network connectivity for your nodes and applications. These network resources include IP address ranges, load balancers, and ingress controllers. To maintain a high quality of service for your applications, you need to strategize and configure these resources.
@@ -184,7 +174,6 @@ Network policy is a Kubernetes feature available in AKS that lets you control th
 
 To use network policy, enable the feature when you create a new AKS cluster. You can't enable network policy on an existing AKS cluster. Plan ahead to enable network policy on the necessary clusters. 
 
->[!NOTE]
 >Network policy should only be used for Linux-based nodes and pods in AKS.
 
 You create a network policy as a Kubernetes resource using a YAML manifest. Policies are applied to defined pods, with ingress or egress rules defining traffic flow. 
@@ -220,10 +209,6 @@ You can complete most operations in AKS using the Azure management tools or thro
 ![Connect to AKS nodes using a bastion host, or jump box](media/operator-best-practices-network/connect-using-bastion-host-simplified.png)
 
 The management network for the bastion host should be secured, too. Use an [Azure ExpressRoute][expressroute] or [VPN gateway][vpn-gateway] to connect to an on-premises network, and control access using network security groups.
-
-## Next steps
-
-This article focused on network connectivity and security. For more information about network basics in Kubernetes, see [Network concepts for applications in Azure Kubernetes Service (AKS)][aks-concepts-network]
 
 <!-- LINKS - External -->
 [cni-networking]: https://github.com/Azure/azure-container-networking/blob/master/docs/cni.md

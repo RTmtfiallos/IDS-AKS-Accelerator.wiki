@@ -1,13 +1,3 @@
----
-title: Best practices for storage and backup
-titleSuffix: Azure Kubernetes Service
-description: Learn the cluster operator best practices for storage, data encryption, and backups in Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: conceptual
-ms.date: 03/10/2021
-
----
-
 # Best practices for storage and backups in Azure Kubernetes Service (AKS)
 
 As you create and manage clusters in Azure Kubernetes Service (AKS), your applications often need storage. Make sure you understand pod performance needs and access methods so that you can select the best storage for your application. The AKS node size may impact your storage choices. Plan for ways to back up and test the restore process for attached storage.
@@ -118,9 +108,6 @@ When your applications store and consume data persisted on disks or in files, yo
 
 Understand the limitations of the different approaches to data backups and if you need to quiesce your data prior to snapshot. Data backups don't necessarily let you restore your application environment of cluster deployment. For more information about those scenarios, see [Best practices for business continuity and disaster recovery in AKS][best-practices-multi-region].
 
-## Next steps
-
-This article focused on storage best practices in AKS. For more information about storage basics in Kubernetes, see [Storage concepts for applications in AKS][aks-concepts-storage].
 
 <!-- LINKS - External -->
 [velero]: https://github.com/heptio/velero

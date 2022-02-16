@@ -11,12 +11,12 @@
   - [Container Security](https://docs.microsoft.com/en-us/azure/aks/concepts-security)
   - [Security controls by Azure Policy](https://docs.microsoft.com/en-us/azure/aks/concepts-security)
   - [Security hardening in host OS](https://docs.microsoft.com/en-us/azure/aks/security-hardened-vm-host-image)
-  - [Access and identity options for AKS](concepts-identity)
-  - [Security concepts for applications and clusters in AKS](concepts-security)
-  - [Network concepts for applications in AKS](concepts-network)
-  - [Storage options for applications in AKS](concepts-storage)
-  - [Scale concepts in AKS](concepts-scale)
-  - [Azure Kubernetes Service Diagnostics](concepts-diagnostics)
+  - [Access and identity options for AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-identity)
+  - [Network concepts for applications in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-network)
+  - [Storage options for applications in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-storage)
+  - [Scale concepts in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-scale)
+  - [Node auto repair](https://docs.microsoft.com/en-us/azure/aks/concepts-scale)
+  
 - #### Frameworks, Reference Architecures, & Best Practices
 
   - [Azure Policy](https://docs.microsoft.com/en-us/azure/aks/policy-reference)

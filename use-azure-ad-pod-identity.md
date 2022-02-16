@@ -1,21 +1,9 @@
----
-title: Use Azure Active Directory pod-managed identities in Azure Kubernetes Service (Preview)
-description: Learn how to use Azure AD pod-managed identities in Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: article
-ms.date: 3/12/2021
-
----
-
 # Use Azure Active Directory pod-managed identities in Azure Kubernetes Service (Preview)
 
 Azure Active Directory (Azure AD) pod-managed identities use Kubernetes primitives to associate [managed identities for Azure resources][az-managed-identities] and identities in Azure AD with pods. Administrators create identities and bindings as Kubernetes primitives that allow pods to access Azure resources that rely on Azure AD as an identity provider.
 
-> [!NOTE]
+
 > The feature described in this document, pod-managed identities (preview), will be replaced with pod-managed identities V2 (preview).
-
-[!INCLUDE [preview features callout](./includes/preview/preview-callout.md)]
-
 ## Before you begin
 
 You must have the following resource installed:
@@ -62,7 +50,6 @@ When you install the Azure AD pod identity via Helm chart or YAML manifest as sh
 
 ## Create an AKS cluster with Azure Container Networking Interface (CNI)
 
-> [!NOTE]
 > This is the default recommended configuration
 
 Create an AKS cluster with Azure CNI and pod-managed identity enabled. The following commands use [az group create][az-group-create] to create a resource group named *myResourceGroup* and the [az aks create][az-aks-create] command to create an AKS cluster named *myAKSCluster* in the *myResourceGroup* resource group.
@@ -143,7 +130,6 @@ az aks update -g $MY_RESOURCE_GROUP -n $MY_CLUSTER --enable-pod-identity --enabl
 
 ## Create an identity
 
-> [!IMPORTANT]
 > You must have the relevant permissions (for example, Owner) on your subscription to create the identity.
 
 Create an identity which will be used by the demo pod with [az identity create][az-identity-create] and set the *IDENTITY_CLIENT_ID* and *IDENTITY_RESOURCE_ID* variables.
@@ -178,11 +164,8 @@ export POD_IDENTITY_NAME="my-pod-identity"
 export POD_IDENTITY_NAMESPACE="my-app"
 az aks pod-identity add --resource-group myResourceGroup --cluster-name myAKSCluster --namespace ${POD_IDENTITY_NAMESPACE}  --name ${POD_IDENTITY_NAME} --identity-resource-id ${IDENTITY_RESOURCE_ID}
 ```
-
-> [!NOTE]
 > The "POD_IDENTITY_NAME" has to be a valid [DNS subdomain name] as defined in [RFC 1123]. 
 
-> [!NOTE]
 > When you assign the pod identity by using `pod-identity add`, the Azure CLI attempts to grant the Managed Identity Operator role over the pod identity (*IDENTITY_RESOURCE_ID*) to the cluster identity.
 
 Azure will create an AzureIdentity resource in your cluster representing the identity in Azure, and an AzureIdentityBinding resource which connects the AzureIdentity to a selector. You can view these resources with
@@ -198,7 +181,6 @@ For a pod to use AAD pod-managed identity, the pod needs an *aadpodidbinding* la
 
 To run a sample application using AAD pod-managed identity, create a `demo.yaml` file with the following contents. Replace *POD_IDENTITY_NAME*, *IDENTITY_CLIENT_ID*, and *IDENTITY_RESOURCE_GROUP* with the values from the previous steps. Replace *SUBSCRIPTION_ID* with your subscription ID.
 
-> [!NOTE]
 > In the previous steps, you created the *POD_IDENTITY_NAME*, *IDENTITY_CLIENT_ID*, and *IDENTITY_RESOURCE_GROUP* variables. You can use a command such as `echo` to display the value you set for variables, for example `echo $IDENTITY_NAME`.
 
 ```yml
@@ -289,9 +271,6 @@ az aks pod-identity delete --name ${POD_IDENTITY_NAME} --namespace ${POD_IDENTIT
 az identity delete -g ${IDENTITY_RESOURCE_GROUP} -n ${IDENTITY_NAME}
 ```
 
-## Next steps
-
-For more information on managed identities, see [Managed identities for Azure resources][az-managed-identities].
 
 <!-- LINKS - external -->
 [az-aks-create]: /cli/azure/aks#az_aks_create

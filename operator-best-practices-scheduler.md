@@ -4,7 +4,6 @@ As you manage clusters in Azure Kubernetes Service (AKS), you often need to isol
 
 This best practices article focuses on basic Kubernetes scheduling features for cluster operators. In this article, you learn how to:
 
-> [!div class="checklist"]
 > * Use resource quotas to provide a fixed amount of resources to teams or workloads
 > * Limit the impact of scheduled maintenance using pod disruption budgets
 

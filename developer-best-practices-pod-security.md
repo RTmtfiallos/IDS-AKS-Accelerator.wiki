@@ -1,19 +1,9 @@
----
-title: Developer best practices - Pod security in Azure Kubernetes Services (AKS)
-description: Learn the developer best practices for how to secure pods in Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: conceptual
-ms.date: 07/28/2020
-ms.author: zarhoads
----
-
 # Best practices for pod security in Azure Kubernetes Service (AKS)
 
 As you develop and run applications in Azure Kubernetes Service (AKS), the security of your pods is a key consideration. Your applications should be designed for the principle of least number of privileges required. Keeping private data secure is top of mind for customers. You don't want credentials like database connection strings, keys, or secrets and certificates exposed to the outside world where an attacker could take advantage of those secrets for malicious purposes. Don't add them to your code or embed them in your container images. This approach would create a risk for exposure and limit the ability to rotate those credentials as the container images will need to be rebuilt.
 
 This best practices article focuses on how to secure pods in AKS. You learn how to:
 
-> [!div class="checklist"]
 > * Use pod security context to limit access to processes and services or privilege escalation
 > * Authenticate with other Azure resources using pod managed identities
 > * Request and retrieve credentials from a digital vault such as Azure Key Vault
@@ -96,13 +86,6 @@ When applications need a credential, they communicate with the digital vault, re
 
 With Key Vault, you store and regularly rotate secrets such as credentials, storage account keys, or certificates. You can integrate Azure Key Vault with an AKS cluster using the [Azure Key Vault provider for the Secrets Store CSI Driver](https://github.com/Azure/secrets-store-csi-driver-provider-azure#usage). The Secrets Store CSI driver enables the AKS cluster to natively retrieve secret contents from Key Vault and securely provide them only to the requesting pod. Work with your cluster operator to deploy the Secrets Store CSI Driver onto AKS worker nodes. You can use a pod managed identity to request access to Key Vault and retrieve the secret contents needed through the Secrets Store CSI Driver.
 
-
-## Next steps
-
-This article focused on how to secure your pods. To implement some of these areas, see the following articles:
-
-* [Use managed identities for Azure resources with AKS][aad-pod-identity]
-* [Integrate Azure Key Vault with AKS][aks-keyvault-csi-driver]
 
 <!-- EXTERNAL LINKS -->
 [aad-pod-identity]: https://github.com/Azure/aad-pod-identity#demo

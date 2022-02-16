@@ -1,21 +1,9 @@
----
-title: Best practices for AKS business continuity and disaster recovery
-description: Learn a cluster operator's best practices to achieve maximum uptime for your applications, providing high availability and preparing for disaster recovery in Azure Kubernetes Service (AKS).
-services: container-service
-author: lastcoolnameleft
-ms.topic: conceptual
-ms.date: 03/11/2021
-ms.author: thfalgou
-ms.custom: fasttrack-edit
-#Customer intent: As an AKS cluster operator, I want to plan for business continuity or disaster recovery to help protect my cluster from region problems.
----
 # Best practices for business continuity and disaster recovery in Azure Kubernetes Service (AKS)
 
 As you manage clusters in Azure Kubernetes Service (AKS), application uptime becomes important. By default, AKS provides high availability by using multiple nodes in a [Virtual Machine Scale Set (VMSS)](../virtual-machine-scale-sets/overview.md). But these multiple nodes don’t protect your system from a region failure. To maximize your uptime, plan ahead to maintain business continuity and prepare for disaster recovery.
 
 This article focuses on how to plan for business continuity and disaster recovery in AKS. You learn how to:
 
-> [!div class="checklist"]
 > * Plan for AKS clusters in multiple regions.
 > * Route traffic across multiple clusters by using Azure Traffic Manager.
 > * Use geo-replication for your container image registries.
@@ -156,13 +144,6 @@ If you use Azure Managed Disks, you can use [Velero on Azure][velero] and [Kaste
 Kubernetes currently provides no native implementation for application-based asynchronous replication. Since containers and Kubernetes are loosely coupled, any traditional application or language approach should work. Typically, the applications themselves replicate the storage requests, which are then written to each cluster's underlying data storage.
 
 ![Application-based asynchronous replication](media/operator-best-practices-bc-dr/aks-app-based-async-repl.png)
-
-## Next steps
-
-This article focuses on business continuity and disaster recovery considerations for AKS clusters. For more information about cluster operations in AKS, see these articles about best practices:
-
-* [Multitenancy and cluster isolation][aks-best-practices-cluster-isolation]
-* [Basic Kubernetes scheduler features][aks-best-practices-scheduler]
 
 <!-- INTERNAL LINKS -->
 [aks-best-practices-scheduler]: operator-best-practices-scheduler.md
