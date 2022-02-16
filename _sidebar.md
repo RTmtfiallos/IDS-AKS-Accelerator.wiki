@@ -71,7 +71,7 @@
 - [Tools & Utilities](Setup-Linux-Jumpbox)
 - [Day One Operations](Day-One-Operations)
 - [Day Two Operations](Day-Two-Operations)
-- [Standard Operating Procedures](SOPs)
+- [Standard Operating Procedures](Standard-Operating-Procedures)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
   - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscope)
