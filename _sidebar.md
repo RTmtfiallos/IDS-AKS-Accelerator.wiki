@@ -45,43 +45,36 @@
 
 - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
 - [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
-- AKS Deployment Wizard
+- [AKS Deployment Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
 
-  - Deployment.sh
+  - [Deployment.sh](Deployment.sh)
   - [ACR Related Post Deployment Tasks
-  ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
+    ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
+  - [Post Deployment Tasks](Post-deploy-tasks)
 - [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
+- [Enable system assigned managed identity during creation of a VM](Enable-system-assigned-managed-identity-during-creation-of-a-VM)
 - Review Security Baselines & Rules
 - Configure MS Defender
 
 ### Dremio Deployment
 
-- Cloning the Repository
-- Installing Dremio on Kubernetes
-- Prerequisites
-- Procedure
-- What to do next
-- Getting the HTTP address for connecting to the Dremio UI
-- Getting the HTTP address for using ODBC or JDBC to connect from BI tools to Dremio
-- Getting the HTTP address for using Apache Arrow Flight to connect from BI tools to Dremio
-- Configure External & Internal DNS
-- Apply Ingress Controller(s)
-- Validate App GAtway & WAF2
-- Validate NGINX Apache Arrow Flight
-- Validate Dremio UI
-- Validate Dremio Arrow Flight
+- [Installing Dremio on Kubernetes](Installing-Dremio-on-Kubernetes)
+- [Apply Ingress Controllers](Apply-Ingress-Controllers)
+- [Configure External & Internal DNS](Configure-External-&-Internal-DNS)
+- [Validate App Gateway & WAF2](Validate-App-Gateway-&-WAF2)
+- [Validate NGINX Apache Arrow Flight](Validate-NGINX-Apache-Arrow-Flight)
+- [Validate Dremio UI](Validate-Dremio-UI)
 
 ### AKS Operations
 
 - [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 - [Tools & Utilities](Setup-Linux-Jumpbox)
-- Day One Operations
-- Day Two Operations
-- [Standard Operating Procedures](https://github.com/RTmtfiallos/ABC-AKS/wiki/SOPs)
+- [Day One Operations](Day-One-Operations)
+- [Day Two Operations](Day-Two-Operations)
+- [Standard Operating Procedures](SOPs)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
   - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscope)
-- Cluster and workload CI/CD pipelines
 - Cluster health and metrics
   - Monitoring & Alerting
 - Cost management and reporting
