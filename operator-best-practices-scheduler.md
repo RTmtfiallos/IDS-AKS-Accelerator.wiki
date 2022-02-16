@@ -1,12 +1,3 @@
----
-title: Operator best practices - Basic scheduler features in Azure Kubernetes Services (AKS)
-description: Learn the cluster operator best practices for using basic scheduler features such as resource quotas and pod disruption budgets in Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: conceptual
-ms.date: 03/09/2021
-
----
-
 # Best practices for basic scheduler features in Azure Kubernetes Service (AKS)
 
 As you manage clusters in Azure Kubernetes Service (AKS), you often need to isolate teams and workloads. The Kubernetes scheduler lets you control the distribution of compute resources, or limit the impact of maintenance events.
@@ -127,24 +118,4 @@ kubectl apply -f nginx-pdb.yaml
 
 Work with your application developers and owners to understand their needs and apply the appropriate pod disruption budgets.
 
-For more information about using pod disruption budgets, see [Specify a disruption budget for your application][k8s-pdbs].
 
-## Next steps
-
-This article focused on basic Kubernetes scheduler features. For more information about cluster operations in AKS, see the following best practices:
-
-* [Multi-tenancy and cluster isolation][aks-best-practices-cluster-isolation]
-* [Advanced Kubernetes scheduler features][aks-best-practices-advanced-scheduler]
-* [Authentication and authorization][aks-best-practices-identity]
-
-<!-- EXTERNAL LINKS -->
-[k8s-resource-quotas]: https://kubernetes.io/docs/concepts/policy/resource-quotas/
-[configure-default-quotas]: https://kubernetes.io/docs/tasks/administer-cluster/manage-resources/memory-default-namespace/
-[k8s-pdbs]: https://kubernetes.io/docs/tasks/run-application/configure-pdb/
-
-<!-- INTERNAL LINKS -->
-[resource-limits]: developer-best-practices-resource-management.md#define-pod-resource-requests-and-limits
-[aks-best-practices-cluster-isolation]: operator-best-practices-cluster-isolation.md
-[aks-best-practices-advanced-scheduler]: operator-best-practices-advanced-scheduler.md
-[aks-best-practices-identity]: operator-best-practices-identity.md
-[k8s-node-selector]: concepts-clusters-workloads.md#node-selectors
