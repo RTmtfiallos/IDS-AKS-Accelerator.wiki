@@ -1,14 +1,3 @@
----
-title: View kubelet logs in Azure Kubernetes Service (AKS)
-description: Learn how to view troubleshooting information in the kubelet logs from Azure Kubernetes Service (AKS) nodes
-services: container-service
-ms.topic: article
-ms.date: 03/05/2019
-
-
-#Customer intent: As a cluster operator, I want to view the logs for the kubelet that runs on each node in an AKS cluster to troubleshoot problems.
----
-
 # Get kubelet logs from Azure Kubernetes Service (AKS) cluster nodes
 
 As part of operating an AKS cluster, you may need to review logs to troubleshoot a problem. Built-in to the Azure portal is the ability to view logs for the [AKS master components][aks-master-logs] or [containers in an AKS cluster][azure-container-logs]. Occasionally, you may need to get *kubelet* logs from an AKS node for troubleshooting purposes.
@@ -71,9 +60,9 @@ I0508 12:28:58.344656    8672 kubelet_node_status.go:497] Using Node Hostname fr
 If you need additional troubleshooting information from the Kubernetes master, see [view Kubernetes master node logs in AKS][aks-master-logs].
 
 <!-- LINKS - internal -->
-[aks-ssh]: ssh.md
-[aks-master-logs]: monitor-aks-reference.md#resource-logs
-[aks-quickstart-cli]: kubernetes-walkthrough.md
-[aks-quickstart-portal]: kubernetes-walkthrough-portal.md
-[aks-master-logs]: monitor-aks-reference.md#resource-logs
-[azure-container-logs]: ../azure-monitor/containers/container-insights-overview.md
+[aks-ssh]: ssh
+[aks-master-logs]: monitor-aks-reference#resource-logs
+[aks-quickstart-cli]: kubernetes-walkthrough
+[aks-quickstart-portal]: kubernetes-walkthrough-portal
+[aks-master-logs]: monitor-aks-reference#resource-logs
+[azure-container-logs]: ../azure-monitor/containers/container-insights-overview
