@@ -78,7 +78,7 @@
     - [Workload deployments](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-deployment)
     - [Admission controllers](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-controllers)
     - [Container registry connectivity](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-container-registry)
-  - [Common Issues](troubleshooting)
+  - [Common Issues](https://docs.microsoft.com/en-us/azure/aks/troubleshooting)
   - [Troubleshooting Linux Performance](troubleshoot-linux)
   - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](ssh)
   - [AKS - Periscope](https://github.com/RTmtfiallos/aks-periscope)
