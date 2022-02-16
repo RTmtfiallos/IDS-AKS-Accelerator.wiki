@@ -74,7 +74,12 @@
 - [Standard Operating Procedures](Standard-Operating-Procedures)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
-  - [Triage](triage)
+  - Triage practices
+    - Cluster Health
+    - Node and pod health
+    - Workload deployments
+    - Admission controllers
+    - Container registry connectivity
   - [Troubleshooting Error Messages](troubleshooting)
   - [Troubleshooting Linux Performance](troubleshoot-linux)
   - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](ssh)
