@@ -52,60 +52,66 @@
   - Production Environment
 
 ### AKS Configuration & Deployment
-
-- [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
-- [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
-- AKS Deployment
+  <Details><Summary>Click to expand</Summary>
+  
+  - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
+  - [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
+  - AKS Deployment
 
   - [Deployment.sh](Deployment.sh)
   - [ACR Related Post Deployment Tasks
     ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
   - [Post Deployment Tasks](Post-deploy-tasks)
-- [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
-- [Enable system assigned managed identity during creation of a VM](Enable-system-assigned-managed-identity-during-creation-of-a-VM)
-- Review Security Baselines & Rules
-- Configure MS Defender
-- [AKS App Gateway Ingress Annotations](https://azure.github.io/application-gateway-kubernetes-ingress/annotations/)
-- [Application Gateway Documentation](https://docs.microsoft.com/en-us/azure/application-gateway/)
+  - [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
+  - [Enable system assigned managed identity during creation of a VM](Enable-system-assigned-managed-identity-during-creation-of-a-VM)
+  - Review Security Baselines & Rules
+  - Configure MS Defender
+  - [AKS App Gateway Ingress Annotations](https://azure.github.io/application-gateway-kubernetes-ingress/annotations/)
+  - [Application Gateway Documentation](https://docs.microsoft.com/en-us/azure/application-gateway/)
+</Details>
 
 ### Dremio Deployment
-
-- [Installing Dremio on Kubernetes](Installing-Dremio-on-Kubernetes)
-- [Apply Ingress Controllers](Apply-Ingress-Controllers)
-- [Configure External & Internal DNS](Configure-External-&-Internal-DNS)
-- [Validate App Gateway & WAF2](Validate-App-Gateway-&-WAF2)
-- [Validate NGINX Apache Arrow Flight](Validate-NGINX-Apache-Arrow-Flight)
-- [Validate Dremio UI](Validate-Dremio-UI)
+  <Details><Summary>Click to expand</Summary>
+  
+  - [Installing Dremio on Kubernetes](Installing-Dremio-on-Kubernetes)
+  - [Apply Ingress Controllers](Apply-Ingress-Controllers)
+  - [Configure External & Internal DNS](Configure-External-&-Internal-DNS)
+  - [Validate App Gateway & WAF2](Validate-App-Gateway-&-WAF2)
+  - [Validate NGINX Apache Arrow Flight](Validate-NGINX-Apache-Arrow-Flight)
+  - [Validate Dremio UI](Validate-Dremio-UI)
+</Details>
 
 ### AKS Operations
-
-- [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
-- [Tools & Utilities](Setup-Linux-Jumpbox)
-- Standard Operating Procedures
-  - [kubectl](kubectl-sops)
-  - [Cluster Operations](cluster-operations-sops)
-  - [Security and authentication](security-authentication-sops)
-  - [Access a private cluster remotely](https://docs.microsoft.com/en-us/azure/aks/command-invoke)
-  - [Monitoring and logging](monitoring-logging-sops)
-- [Patching and Upgrade guidance](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-upgrade-practices)
-- Troubleshooting
-  - [Triage practices](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-practices)
-    - [Cluster Health](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-cluster-health)
-    - [Node and pod health](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-node-health)
-    - [Workload deployments](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-deployment)
-    - [Admission controllers](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-controllers)
-    - [Container registry connectivity](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-container-registry)
-  - [Common Issues](https://docs.microsoft.com/en-us/azure/aks/troubleshooting)
-  - [Troubleshooting Linux Performance](troubleshoot-linux)
-  - [Troubleshooting bad gateway errors in Application Gateway](https://docs.microsoft.com/en-us/azure/application-gateway/application-gateway-troubleshooting-502)
-  - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](https://docs.microsoft.com/en-us/azure/aks/ssh)
-  - [AKS - Periscope](https://github.com/RTmtfiallos/aks-periscope)
-  - [View the kubelet logs](kubelet-logs)
-  - [View the Kubernetes master node logs](monitor-aks-reference)
-- Cluster health and metrics
-  - [Monitoring AKS with Azure Monitoring](https://docs.microsoft.com/en-us/azure/aks/monitor-aks?bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json&toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json)
-  - [Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)
-  - [Recommended metric alerts from Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-metric-alerts)
-- [Cost management and reporting](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/eslz-cost-governance-with-kubecost?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json)
-- [Storage and backups](operator-best-practices-storage)
-- [Business continuity and disaster recovery](operator-best-practices-multi-region)
+  <Details><Summary>Click to expand</Summary>
+    
+  - [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
+  - [Tools & Utilities](Setup-Linux-Jumpbox)
+  - Standard Operating Procedures
+    - [kubectl](kubectl-sops)
+    - [Cluster Operations](cluster-operations-sops)
+    - [Security and authentication](security-authentication-sops)
+    - [Access a private cluster remotely](https://docs.microsoft.com/en-us/azure/aks/command-invoke)
+    - [Monitoring and logging](monitoring-logging-sops)
+  - [Patching and Upgrade guidance](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-upgrade-practices)
+  - Troubleshooting
+    - [Triage practices](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-practices)
+      - [Cluster Health](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-cluster-health)
+      - [Node and pod health](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-node-health)
+      - [Workload deployments](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-deployment)
+      - [Admission controllers](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-controllers)
+      - [Container registry connectivity](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-container-registry)
+    - [Common Issues](https://docs.microsoft.com/en-us/azure/aks/troubleshooting)
+    - [Troubleshooting Linux Performance](troubleshoot-linux)
+    - [Troubleshooting bad gateway errors in Application Gateway](https://docs.microsoft.com/en-us/azure/application-gateway/application-gateway-troubleshooting-502)
+    - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](https://docs.microsoft.com/en-us/azure/aks/ssh)
+    - [AKS - Periscope](https://github.com/RTmtfiallos/aks-periscope)
+    - [View the kubelet logs](kubelet-logs)
+    - [View the Kubernetes master node logs](monitor-aks-reference)
+  - Cluster health and metrics
+    - [Monitoring AKS with Azure Monitoring](https://docs.microsoft.com/en-us/azure/aks/monitor-aks?bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json&toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json)
+    - [Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)
+    - [Recommended metric alerts from Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-metric-alerts)
+  - [Cost management and reporting](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/eslz-cost-governance-with-kubecost?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json)
+  - [Storage and backups](operator-best-practices-storage)
+  - [Business continuity and disaster recovery](operator-best-practices-multi-region)
+</Details>
