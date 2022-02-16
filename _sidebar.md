@@ -16,6 +16,7 @@
   - [Storage options for applications in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-storage)
   - [Scale concepts in AKS](https://docs.microsoft.com/en-us/azure/aks/concepts-scale)
   - [Node auto repair](https://docs.microsoft.com/en-us/azure/aks/concepts-scale)
+  - [Azure Firewall for AKS](https://docs.microsoft.com/en-us/azure/architecture/example-scenario/aks-firewall/aks-firewall)
 - #### Frameworks, Reference Architecures, & Best Practices
 
   - [Azure Policy](https://docs.microsoft.com/en-us/azure/aks/policy-reference)
@@ -97,6 +98,7 @@
 - Cluster health and metrics
   - [Monitoring AKS with Azure Monitoring](https://docs.microsoft.com/en-us/azure/aks/monitor-aks?bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json&toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json)
   - [Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)
+  - [Recommended metric alerts from Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-metric-alerts)
 - [Cost management and reporting](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/eslz-cost-governance-with-kubecost?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json)
 - [Storage and backups](operator-best-practices-storage)
 - [Business continuity and disaster recovery](operator-best-practices-multi-region)
