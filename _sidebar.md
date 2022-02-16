@@ -34,12 +34,17 @@
   - [Best practices for storage and backups](operator-best-practices-storage)
   - [Best practices for business continuity and disaster recovery](operator-best-practices-multi-region)
 - #### Non-Functional Requirements
-- #### Visio Diagram
+
+  - [Word Document](https://github.com/RTmtfiallos/ABC-AKS/blob/main/assets/ABC%20Supply%20AKS%20%26%20Dremio%20NFR%20Requirements_20210301_v1.4.docx)
+- #### Environment/Visio Diagrams
+
+  - [Development Environment](https://github.com/RTmtfiallos/ABC-AKS/blob/main/assets/ABCDS-AKS-Dremio_v3.vsd)
+  - Production Environment
 
 ### AKS Configuration & Deployment
 
-- RT-AKS Deploy helper / Wizard
-- Bicep & ARM Templates
+- [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
+- [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
 - AKS Deployment
 
   - Deployment.sh
@@ -55,8 +60,6 @@
   - Helm/Tiller
 - Review Security Baselines & Rules
 - Configure MS Defender
-- AKS Validation
-- Test Container Deployment
 
 ### Dremio Deployment
 
@@ -77,6 +80,7 @@
 
 ### AKS Operations
 
+- [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 - Tools & Utilities
 - Day One Operations
 - Day Two Operations
