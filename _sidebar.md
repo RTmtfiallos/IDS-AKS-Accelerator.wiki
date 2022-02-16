@@ -6,13 +6,12 @@
 
   - [Azure Kubernetes Service](Azure-Kubernetes-Service)
   - [Kubernetes core concepts for AKS](concepts-clusters-workloads)
-  - [Best practices for authentication and authorization in AKS](operator-best-practices-identity)
   - [Quotas, virtual machine size restrictions, and region availability in AKS](quotas-skus-regions)
   - [Access and identity options for AKS](concepts-identity)
   - [Security concepts for applications and clusters in AKS](concepts-security)
   - [Network concepts for applications in AKS](concepts-network)
   - [Storage options for applications in AKS](concepts-storage)
-  - [Network concepts for applications in AKS](concepts-scale)
+  - [Scale concepts in AKS](concepts-scale)
   - [Azure Kubernetes Service Diagnostics](concepts-diagnostics)
 - #### Frameworks, Reference Architecures, & Best Practices
 

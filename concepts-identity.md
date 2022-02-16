@@ -30,7 +30,6 @@ The following permissions are needed by the identity creating and operating the 
 
 The following permissions are used by the AKS cluster identity, which is created and associated with the AKS cluster. Each permission is used for the reasons below:
 
-> [!div class="mx-tableFixed"]
 > | Permission | Reason |
 > |---|---|
 > | `Microsoft.ContainerService/managedClusters/*`  <br/> | Required for creating users and operating the cluster

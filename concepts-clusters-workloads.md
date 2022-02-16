@@ -2,7 +2,7 @@
 
 Application development continues to move toward a container-based approach, increasing our need to orchestrate and manage resources. As the leading platform, Kubernetes provides reliable scheduling of fault-tolerant application workloads. Azure Kubernetes Service (AKS), a managed Kubernetes offering, further simplifies container-based application deployment and management.
 
-This article introduces:
+This document introduces:
 * Core Kubernetes infrastructure components:
     * *control plane*
     * *nodes*
@@ -51,8 +51,7 @@ While you don't need to configure components (like a highly available *etcd* sto
 
 To configure or directly access a control plane, deploy a self-managed Kubernetes cluster using [Cluster API Provider Azure][cluster-api-provider-azure].
 
-For associated best practices, see [Best practices for cluster security and upgrades in AKS][operator-best-practices-cluster-security].
-
+For associated best practices, see [Best practices for cluster security and upgrades in AKS](operator-best-practices-cluster-security)
 ## Nodes and node pools
 
 To run your applications and supporting services, you need a Kubernetes *node*. An AKS cluster has at least one node, an Azure virtual machine (VM) that runs the Kubernetes node components and container runtime.
@@ -67,7 +66,7 @@ To run your applications and supporting services, you need a Kubernetes *node*. 
 
 The Azure VM size for your nodes defines the storage CPUs, memory, size, and type available (such as high-performance SSD or regular HDD). Plan the node size around whether your applications may require large amounts of CPU and memory or high-performance storage. Scale out the number of nodes in your AKS cluster to meet demand.
 
-In AKS, the VM image for your cluster's nodes is based on Ubuntu Linux or Windows Server 2019. When you create an AKS cluster or scale out the number of nodes, the Azure platform automatically creates and configures the requested number of VMs. Agent nodes are billed as standard VMs, so any VM size discounts (including [Azure reservations][reservation-discounts]) are automatically applied.
+In AKS, the VM image for your cluster's nodes is based on Ubuntu Linux or Windows Server 2019. When you create an AKS cluster or scale out the number of nodes, the Azure platform automatically creates and configures the requested number of VMs. Agent nodes are billed as standard VMs, so any VM size discounts (including Azure reservations) are automatically applied.
 
 If you need advanced configuration and control on your Kubernetes node container runtime and OS, you can deploy a self-managed cluster using [Cluster API Provider Azure][cluster-api-provider-azure].
 
@@ -82,7 +81,6 @@ kubectl describe node [NODE_NAME]
 
 To maintain node performance and functionality, AKS reserves resources on each node. As a node grows larger in resources, the resource reservation grows due to a higher need for management of user-deployed pods.
 
->[!NOTE]
 > Using AKS add-ons such as Container Insights (OMS) will consume additional node resources.
 
 Two types of resources are reserved:
@@ -121,7 +119,7 @@ For example, if a node offers 7 GB, it will report 34% of memory not allocatable
 
 In addition to reservations for Kubernetes itself, the underlying node OS also reserves an amount of CPU and memory resources to maintain OS functions.
 
-For associated best practices, see [Best practices for basic scheduler features in AKS][operator-best-practices-scheduler].
+For associated best practices, see [Best practices for basic scheduler features in AKS](operator-best-practices-scheduler).
 
 ### Node pools
 
@@ -132,7 +130,7 @@ Nodes of the same configuration are grouped together into *node pools*. A Kubern
 
 You scale or upgrade an AKS cluster against the default node pool. You can choose to scale or upgrade a specific node pool. For upgrade operations, running containers are scheduled on other nodes in the node pool until all the nodes are successfully upgraded.
 
-For more information about how to use multiple node pools in AKS, see [Create and manage multiple node pools for a cluster in AKS][use-multiple-node-pools].
+For more information about how to use multiple node pools in AKS, see [Create and manage multiple node pools for a cluster in AKS](use-multiple-node-pools).
 
 ### Node selectors
 
@@ -155,8 +153,7 @@ spec:
     "kubernetes.io/os": linux
 ```
 
-For more information on how to control where pods are scheduled, see [Best practices for advanced scheduler features in AKS][operator-best-practices-advanced-scheduler].
-
+For more information on how to control where pods are scheduled, see [Best practices for advanced scheduler features in AKS](operator-best-practices-advanced-scheduler)
 ## Pods
 
 Kubernetes uses *pods* to run an instance of your application. A pod represents a single instance of your application. 
@@ -256,7 +253,6 @@ Like StatefulSets, a DaemonSet is defined as part of a YAML definition using `ki
 
 For more information, see [Kubernetes DaemonSets][kubernetes-daemonset].
 
-> [!NOTE]
 > If using the [Virtual Nodes add-on](virtual-nodes-cli.md#enable-virtual-nodes-addon), DaemonSets will not create pods on the virtual node.
 
 ## Namespaces
@@ -299,15 +295,14 @@ This article covers some of the core Kubernetes components and how they apply to
 [azure-cloud-shell]: https://shell.azure.com
 
 <!-- INTERNAL LINKS -->
-[aks-concepts-identity]: concepts-identity.md
-[aks-concepts-security]: concepts-security.md
-[aks-concepts-scale]: concepts-scale.md
-[aks-concepts-storage]: concepts-storage.md
-[aks-concepts-network]: concepts-network.md
+[aks-concepts-identity]: concepts-identity
+[aks-concepts-security]: concepts-security
+[aks-concepts-scale]: concepts-scale
+[aks-concepts-storage]: concepts-storage
+[aks-concepts-network]: concepts-network
 [acr-helm]: ../container-registry/container-registry-helm-repos.md
-[aks-helm]: kubernetes-helm.md
-[operator-best-practices-cluster-security]: operator-best-practices-cluster-security.md
-[operator-best-practices-scheduler]: operator-best-practices-scheduler.md
-[use-multiple-node-pools]: use-multiple-node-pools.md
-[operator-best-practices-advanced-scheduler]: operator-best-practices-advanced-scheduler.md
-[reservation-discounts]:../cost-management-billing/reservations/save-compute-costs-reservations.md
+[aks-helm]: kubernetes-helm
+[operator-best-practices-cluster-security]: operator-best-practices-cluster-security[operator-best-practices-scheduler]: operator-best-practices-scheduler
+[use-multiple-node-pools]: use-multiple-node-pools
+[operator-best-practices-advanced-scheduler]: operator-best-practices-advanced-scheduler
+[reservation-discounts]:../cost-management-billing/reservations/save-compute-costs-reservations
