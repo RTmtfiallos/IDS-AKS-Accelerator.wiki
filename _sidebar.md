@@ -75,6 +75,8 @@
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
   - [Triage](triage)
+  - [Troubleshooting Error Messages](troubleshooting)
+  - [Troubleshooting Linux Performance](troubleshoot-linux)
   - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](ssh)
   - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscope)
   - [View the kubelet logs](kubelet-logs)
