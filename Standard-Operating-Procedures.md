@@ -10,4 +10,23 @@ By default, all resources are created in the `default` namespace, unless a names
 
 Namespace defaults are set in your cluster’s context configuration. We change the default you will need to use the `kubectl` `set-config` command and specify the name of the namespace want to be used as default.
 
-## Upgrading Kubernetes
+Scale an AKS cluster
+Stop/Deallocate nodes with Scale-down Mode (preview)
+Stop an AKS cluster
+Use planned maintenance (preview)
+Cloud Controller Manager (preview)
+Upgrade an AKS cluster
+Use Uptime SLA
+Use proximity placement groups
+Upgrade the node image
+Upgrade the node image automatically with GitHub Actions
+Process node OS updates
+Configure an AKS cluster
+Custom node configuration (preview)
+Integrate ACR with an AKS cluster
+Use Cluster Autoscaler
+Use Availability Zones
+Deploy AKS with Terraform
+Azure portal Kubernetes resource view
+Use tags
+Use cluster extensions (preview)
