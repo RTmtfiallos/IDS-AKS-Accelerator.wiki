@@ -1,14 +1,3 @@
----
-title: Monitor Azure Kubernetes Service (AKS) with Azure Monitor
-description: Describes how to use Azure Monitor monitor the health and performance of AKS clusters and their workloads.
-ms.service:  azure-monitor
-ms.topic: conceptual
-author: bwren
-ms.author: bwren
-ms.date: 07/29/2021
-
----
-
 # Monitoring Azure Kubernetes Service (AKS) with Azure Monitor
 This scenario describes how to use Azure Monitor to monitor the health and performance of Azure Kubernetes Service (AKS). It includes collection of telemetry critical for monitoring, analysis and visualization of collected data to identify trends, and how to configure alerting to be proactively notified of critical issues.
 
