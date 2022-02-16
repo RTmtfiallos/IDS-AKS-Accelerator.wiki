@@ -45,14 +45,12 @@
 
 - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
 - [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
-- AKS Deployment
+- AKS Deployment Wizard
 
   - Deployment.sh
-  - Post.sh
-  - TLS.sh
   - [ACR Related Post Deployment Tasks
   ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
-- [Create Bastion Linux Jump box](Setup-Linux-Jumpbox)
+- [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
 - Review Security Baselines & Rules
 - Configure MS Defender
 
@@ -76,7 +74,7 @@
 ### AKS Operations
 
 - [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
-- Tools & Utilities
+- [Tools & Utilities](Setup-Linux-Jumpbox)
 - Day One Operations
 - Day Two Operations
 - [Standard Operating Procedures](https://github.com/RTmtfiallos/ABC-AKS/wiki/SOPs)
