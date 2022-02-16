@@ -3,6 +3,8 @@
 ### AKS Design & Architecture
 
 - #### AKS Overview, High-level Design, & Diagrams
+  <details>
+  <summary>click to expand</summary>
 
   - [Azure Kubernetes Service](Azure-Kubernetes-Service)
   - [Kubernetes core concepts for AKS](concepts-clusters-workloads)
@@ -14,7 +16,12 @@
   - [Storage options for applications in AKS](concepts-storage)
   - [Network concepts for applications in AKS](concepts-scale)
   - [Azure Kubernetes Service Diagnostics](concepts-diagnostics)
+
+</details>
+
 - #### Frameworks, Reference Architecures, & Best Practices
+  <details>
+  <summary>click to expand</summary>
 
   - [Azure Policy](https://docs.microsoft.com/en-us/azure/aks/policy-reference)
   - [PSRule for Azure](PSRule-for-Azure)
@@ -33,6 +40,9 @@
   - [Best practices for network connectivity](operator-best-practices-network)
   - [Best practices for storage and backups](operator-best-practices-storage)
   - [Best practices for business continuity and disaster recovery](operator-best-practices-multi-region)
+
+</details>
+
 - #### Non-Functional Requirements
 
   - [Word Document](https://github.com/RTmtfiallos/ABC-AKS/blob/main/assets/ABC%20Supply%20AKS%20%26%20Dremio%20NFR%20Requirements_20210301_v1.4.docx)
