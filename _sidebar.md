@@ -74,7 +74,11 @@
 - [Standard Operating Procedures](Standard-Operating-Procedures)
 - Kubernetes Upgrade & Maintenance
 - Troubleshooting
+  - [Triage](triage)
+  - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](ssh)
   - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscope)
+  - [View the kubelet logs](kubelet-logs)
+  - [View the Kubernetes master node logs](monitor-aks-reference)
 - Cluster health and metrics
   - Monitoring & Alerting
 - Cost management and reporting
