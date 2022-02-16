@@ -72,7 +72,9 @@
 
 - [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 - [Tools & Utilities](Setup-Linux-Jumpbox)
-- [Standard Operating Procedures](Standard-Operating-Procedures)
+- Standard Operating Procedures
+  - [kubectl](kubectl-sops)
+  - [Cluster Operations](cluster-operations-sops)
 - [Patching and Upgrade guidance](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-upgrade-practices)
 - Troubleshooting
   - [Triage practices](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-practices)
