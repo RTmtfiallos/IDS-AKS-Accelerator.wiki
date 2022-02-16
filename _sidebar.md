@@ -52,14 +52,7 @@
   - TLS.sh
   - [ACR Related Post Deployment Tasks
   ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
-- Create Bastion Jump boxes (Windows & Linux)
-
-  - kubectl
-  - vi
-  - curl
-  - wget
-  - Azure CLI
-  - Helm/Tiller
+- [Create Bastion Linux Jump box](Setup-Linux-Jumpbox)
 - Review Security Baselines & Rules
 - Configure MS Defender
 
