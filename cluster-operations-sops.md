@@ -1,0 +1,16 @@
+# Cluster Operations
+
+* [Scale an AKS cluster](https://docs.microsoft.com/en-us/azure/aks/scale-cluster)
+* [Stop/Deallocate nodes with Scale-down Mode (preview)](https://docs.microsoft.com/en-us/azure/aks/scale-down-mode)
+* [Stop an AKS cluster](https://docs.microsoft.com/en-us/azure/aks/start-stop-cluster)
+* [Use planned maintenance (preview)](https://docs.microsoft.com/en-us/azure/aks/planned-maintenance)
+* [Cloud Controller Manager (preview)](https://docs.microsoft.com/en-us/azure/aks/out-of-tree)
+* [Upgrade an AKS cluster](https://docs.microsoft.com/en-us/azure/aks/upgrade-cluster)
+* [Use Uptime SLA](https://docs.microsoft.com/en-us/azure/aks/uptime-sla)
+* [Use proximity placement groups](https://docs.microsoft.com/en-us/azure/aks/reduce-latency-ppg)
+* [Upgrade the node image](https://docs.microsoft.com/en-us/azure/aks/node-image-upgrade)
+* [Upgrade the node image automatically with GitHub Actions](https://docs.microsoft.com/en-us/azure/aks/node-upgrade-github-actions)
+* [Process node OS updates](https://docs.microsoft.com/en-us/azure/aks/node-updates-kured)
+* [Configure an AKS cluster](https://docs.microsoft.com/en-us/azure/aks/cluster-configuration)
+* [Custom node configuration (preview)](https://docs.microsoft.com/en-us/azure/aks/custom-node-configuration)
+* [Integrate ACR with an AKS cluster](https://docs.microsoft.com/en-us/azure/aks/cluster-container-registry-integration)
