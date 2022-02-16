@@ -86,5 +86,6 @@
   - [View the Kubernetes master node logs](monitor-aks-reference)
 - Cluster health and metrics
   - [Monitoring AKS with Azure Monitoring](https://docs.microsoft.com/en-us/azure/aks/monitor-aks?bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json&toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json)
+  - [Container Insights](https://docs.microsoft.com/en-us/azure/azure-monitor/containers/container-insights-overview)
 - [Cost management and reporting](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/eslz-cost-governance-with-kubecost?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json)
 - Recovery
