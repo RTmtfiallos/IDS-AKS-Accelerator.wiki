@@ -1,16 +1,3 @@
----
-title: Manage Azure RBAC in Kubernetes From Azure
-titleSuffix: Azure Kubernetes Service
-description: Learn how to use Azure RBAC for Kubernetes Authorization with Azure Kubernetes Service (AKS).
-services: container-service
-ms.topic: article
-ms.date: 02/09/2021
-ms.author: jpalma
-author: palma21
-
-#Customer intent: As a cluster operator or developer, I want to learn how to leverage Azure RBAC permissions to authorize actions within the AKS cluster.
----
-
 # Use Azure RBAC for Kubernetes Authorization
 
 Today you can already leverage [integrated authentication between Azure Active Directory (Azure AD) and AKS](managed-aad.md). When enabled, this integration allows customers to use Azure AD users, groups, or service principals as subjects in Kubernetes RBAC, see more [here](azure-ad-rbac.md).
@@ -244,22 +231,3 @@ az role definition delete -n "AKS Deployment Reader"
 ```azurecli-interactive
 az group delete -n MyResourceGroup
 ```
-
-## Next steps
-
-- Read more about AKS Authentication, Authorization, Kubernetes RBAC, and Azure RBAC [here](concepts-identity.md).
-- Read more about Azure RBAC [here](../role-based-access-control/overview.md).
-- Read more about the all the actions you can use to granularly define custom Azure roles for Kubernetes authorization [here](../role-based-access-control/resource-provider-operations.md#microsoftcontainerservice).
-
-
-<!-- LINKS - Internal -->
-[aks-support-policies]: support-policies.md
-[aks-faq]: faq.md
-[az-extension-add]: /cli/azure/extension#az_extension_add
-[az-extension-update]: /cli/azure/extension#az_extension_update
-[az-feature-list]: /cli/azure/feature#az_feature_list
-[az-feature-register]: /cli/azure/feature#az_feature_register
-[az-aks-install-cli]: /cli/azure/aks#az_aks_install_cli
-[az-provider-register]: /cli/azure/provider#az_provider_register
-[az-aks-update]: /cli/azure/aks#az_aks_update
-[managed-aad]: ./managed-aad.md
