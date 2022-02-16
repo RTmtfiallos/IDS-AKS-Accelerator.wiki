@@ -50,6 +50,8 @@
   - Deployment.sh
   - Post.sh
   - TLS.sh
+  - [ACR Related Post Deployment Tasks
+  ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
 - Create Bastion Jump boxes (Windows & Linux)
 
   - kubectl
