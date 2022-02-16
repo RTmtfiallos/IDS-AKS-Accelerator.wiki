@@ -30,15 +30,13 @@ With Azure AD-integrated clusters in AKS, you create *Roles* or *ClusterRoles* d
 1. Kubernetes RBAC and cluster policies are applied.
 1. Developer's request is successful based on previous validation of Azure AD group membership and Kubernetes RBAC and policies.
 
-To create an AKS cluster that uses Azure AD, see [Integrate Azure Active Directory with AKS][aks-aad].
-
 ## Use Kubernetes role-based access control (Kubernetes RBAC)
 
 > **Best practice guidance**
 > 
 > Define user or group permissions to cluster resources with Kubernetes RBAC. Create roles and bindings that assign the least amount of permissions required. Integrate with Azure AD to automatically update any user status or group membership change and keep access to cluster resources current.
 
-In Kubernetes, you provide granular access control to cluster resources. You define permissions at the cluster level, or to specific namespaces. You determine what resources can be managed and with what permissions. You then apply these roles to users or groups with a binding. For more information about *Roles*, *ClusterRoles*, and *Bindings*, see [Access and identity options for Azure Kubernetes Service (AKS)][aks-concepts-identity].
+In Kubernetes, you provide granular access control to cluster resources. You define permissions at the cluster level, or to specific namespaces. You determine what resources can be managed and with what permissions. You then apply these roles to users or groups with a binding. 
 
 As an example, you create a role with full access to resources in the namespace named *finance-app*, as shown in the following example YAML manifest:
 
@@ -73,9 +71,6 @@ roleRef:
 ```
 
 When *developer1\@contoso.com* is authenticated against the AKS cluster, they have full permissions to resources in the *finance-app* namespace. In this way, you logically separate and control access to resources. Use Kubernetes RBAC in conjunction with Azure AD-integration.
-
-To see how to use Azure AD groups to control access to Kubernetes resources using Kubernetes RBAC, see [Control access to cluster resources using role-based access control and Azure Active Directory identities in AKS][azure-ad-rbac].
-
 ## Use Azure RBAC 
 > **Best practice guidance** 
 > 
@@ -88,15 +83,13 @@ There are two levels of access needed to fully operate an AKS cluster:
       * Control scaling or upgrading your cluster using the AKS APIs
       * Pull your `kubeconfig`.
 
-    To see how to control access to the AKS resource and the `kubeconfig`, see [Limit access to cluster configuration file](control-kubeconfig-access.md).
-
 2. Access to the Kubernetes API. 
     
     This access level is controlled either by:
     * [Kubernetes RBAC](#use-kubernetes-role-based-access-control-kubernetes-rbac) (traditionally) or 
     * By integrating Azure RBAC with AKS for kubernetes authorization.
 
-    To see how to granularly give permissions to the Kubernetes API using Azure RBAC, see [Use Azure RBAC for Kubernetes authorization](manage-azure-rbac.md).
+    To see how to granularly give permissions to the Kubernetes API using Azure RBAC, see [Use Azure RBAC for Kubernetes authorization](manage-azure-rbac).
 
 ## Use Pod-managed Identities
 
@@ -109,9 +102,7 @@ There are two levels of access needed to fully operate an AKS cluster:
 
 To access other Azure services, like Cosmos DB, Key Vault, or Blob Storage, the pod needs access credentials. You could define access credentials with the container image or inject them as a Kubernetes secret. Either way, you would need to manually create and assign them. Usually, these credentials are reused across pods and aren't regularly rotated.
 
-With pod-managed identities for Azure resources, you automatically request access to services through Azure AD. Pod-managed identities is now currently in preview for AKS. Please refer to the [Use Azure Active Directory pod-managed identities in Azure Kubernetes Service (Preview)](./use-azure-ad-pod-identity.md) documentation to get started. 
-
-Azure Active Directory Pod Identity supports 2 modes of operation:
+With pod-managed identities for Azure resources, you automatically request access to services through Azure AD. Pod-managed identities is now currently in preview for AKS. Azure Active Directory Pod Identity supports 2 modes of operation:
 
 1. Standard Mode: In this mode, the following 2 components are deployed to the AKS cluster: 
     * [Managed Identity Controller(MIC)](https://azure.github.io/aad-pod-identity/docs/concepts/mic/): A Kubernetes controller that watches for changes to pods, [AzureIdentity](https://azure.github.io/aad-pod-identity/docs/concepts/azureidentity/) and [AzureIdentityBinding](https://azure.github.io/aad-pod-identity/docs/concepts/azureidentitybinding/) through the Kubernetes API Server. When it detects a relevant change, the MIC adds or deletes [AzureAssignedIdentity](https://azure.github.io/aad-pod-identity/docs/concepts/azureassignedidentity/) as needed. Specifically, when a pod is scheduled, the MIC assigns the managed identity on Azure to the underlying VMSS used by the node pool during the creation phase. When all pods using the identity are deleted, it removes the identity from the VMSS of the node pool, unless the same managed identity is used by other pods. The MIC takes similar actions when AzureIdentity or AzureIdentityBinding are created or deleted.
@@ -119,12 +110,9 @@ Azure Active Directory Pod Identity supports 2 modes of operation:
 
 2. Managed Mode: In this mode, there is only NMI. The identity needs to be manually assigned and managed by the user. For more information, see [Pod Identity in Managed Mode](https://azure.github.io/aad-pod-identity/docs/configure/pod_identity_in_managed_mode/). In this mode, when you use the [az aks pod-identity add](/cli/azure/aks/pod-identity#az_aks_pod_identity_add) command to add a pod identity to an Azure Kubernetes Service (AKS) cluster, it creates the [AzureIdentity](https://azure.github.io/aad-pod-identity/docs/concepts/azureidentity/) and [AzureIdentityBinding](https://azure.github.io/aad-pod-identity/docs/concepts/azureidentitybinding/) in the namespace specified by the `--namespace` parameter, while the AKS resource provider assigns the managed identity specified by the `--identity-resource-id` parameter to virtual machine scale set (VMSS) of each node pool in the AKS cluster.
 
-> [!NOTE]
-> If you instead decide to install the Azure Active Directory Pod Identity using the [AKS cluster add-on](./use-azure-ad-pod-identity.md), the setup will use the `managed` mode.
-
 The `managed` mode provides the following advantages over the `standard`:
 
-1. Identity assignment on the VMSS of a node pool can take up 40-60s. In case of cronjobs or applications that require access to the identity and can't tolerate the assignment delay, it's best to use `managed` mode as the identity is pre-assigned to the VMSS of the node pool, manually or via the [az aks pod-identity add](/cli/azure/aks/pod-identity#az_aks_pod_identity_add) command.
+1. Identity assignment on the VMSS of a node pool can take up 40-60s. In case of cronjobs or applications that require access to the identity and can't tolerate the assignment delay, it's best to use `managed` mode as the identity is pre-assigned to the VMSS of the node pool, manually or via the az aks pod-identity add command.
 2. In `standard` mode, MIC requires write permissions on the VMSS used by the AKS cluster and `Managed Identity Operator` permission on the user-assigned managed identities. While running in `managed mode`, since there is no MIC, the role assignments are not required.
 
 Instead of manually defining credentials for pods, pod-managed identities request an access token in real time, using it to access only their assigned services. In AKS, there are two components that handle the operations to allow pods to use managed identities:
@@ -150,32 +138,6 @@ In the following example, a developer creates a pod that uses a managed identity
 1. A developer deploys a pod with a managed identity that requests an access token through the NMI server.
 1. The token is returned to the pod and used to access Azure SQL Database
 
-> [!NOTE]
 > Pod-managed identities is currently in preview status.
 
-To use Pod-managed identities, see [Use Azure Active Directory pod-managed identities in Azure Kubernetes Service (Preview)](use-azure-ad-pod-identity.md).
-
-## Next steps
-
-This best practices article focused on authentication and authorization for your cluster and resources. To implement some of these best practices, see the following articles:
-
-* [Integrate Azure Active Directory with AKS][aks-aad]
-* [Use Azure Active Directory pod-managed identities in Azure Kubernetes Service (Preview)](use-azure-ad-pod-identity.md)
-
-For more information about cluster operations in AKS, see the following best practices:
-
-* [Multi-tenancy and cluster isolation][aks-best-practices-cluster-isolation]
-* [Basic Kubernetes scheduler features][aks-best-practices-scheduler]
-* [Advanced Kubernetes scheduler features][aks-best-practices-advanced-scheduler]
-
-<!-- EXTERNAL LINKS -->
-[aad-pod-identity]: https://github.com/Azure/aad-pod-identity
-
-<!-- INTERNAL LINKS -->
-[aks-concepts-identity]: concepts-identity.md
-[aks-aad]: azure-ad-integration-cli.md
-[managed-identities:]: ../active-directory/managed-identities-azure-resources/overview.md
-[aks-best-practices-scheduler]: operator-best-practices-scheduler.md
-[aks-best-practices-advanced-scheduler]: operator-best-practices-advanced-scheduler.md
-[aks-best-practices-cluster-isolation]: operator-best-practices-cluster-isolation.md
-[azure-ad-rbac]: azure-ad-rbac.md
+To use Pod-managed identities, see [Use Azure Active Directory pod-managed identities in Azure Kubernetes Service (Preview)](use-azure-ad-pod-identity).
