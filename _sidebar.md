@@ -16,7 +16,7 @@
   - [Azure Kubernetes Service Diagnostics](concepts-diagnostics)
 - #### Frameworks, Reference Architecures, & Best Practices
 
-  - [Azure Policy](https://docs.microsoft.com/en-us/azure/governance/policy/overview)
+  - [Azure Policy](https://docs.microsoft.com/en-us/azure/aks/policy-reference)
   - [PSRule for Azure](PSRule-for-Azure)
   - [Microsoft Cloud Adoption Framework for Azure](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/)
   - [AKS Secure Baseline Reference Architecture](secure-baseline-aks-content)
@@ -85,7 +85,6 @@
   - [View the kubelet logs](kubelet-logs)
   - [View the Kubernetes master node logs](monitor-aks-reference)
 - Cluster health and metrics
-  - [Configure Monitoring](monitor-aks)
   - [Monitoring AKS with Azure Monitoring](https://docs.microsoft.com/en-us/azure/aks/monitor-aks?bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json&toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json)
-- Cost management and reporting
+- [Cost management and reporting](https://docs.microsoft.com/en-us/azure/cloud-adoption-framework/scenarios/aks/eslz-cost-governance-with-kubecost?toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json&bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json)
 - Recovery
