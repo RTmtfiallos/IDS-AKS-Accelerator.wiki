@@ -67,8 +67,6 @@ When this pod is deployed using `kubectl apply -f gpu-toleration.yaml`, Kubernet
 
 When you apply taints, work with your application developers and owners to allow them to define the required tolerations in their deployments.
 
-For more information about how to use multiple node pools in AKS, see [Create and manage multiple node pools for a cluster in AKS][use-multiple-node-pools].
-
 ### Behavior of taints and tolerations in AKS
 
 When you upgrade a node pool in AKS, taints and tolerations follow a set pattern as they're applied to new nodes:
@@ -185,8 +183,6 @@ spec:
 
 The *IgnoredDuringExecution* part of the setting indicates that the pod shouldn't be evicted from the node if the node labels change. The Kubernetes scheduler only uses the updated node labels for new pods being scheduled, not pods already scheduled on the nodes.
 
-For more information, see [Affinity and anti-affinity][k8s-affinity].
-
 ### Inter-pod affinity and anti-affinity
 
 One final approach for the Kubernetes scheduler to logically isolate workloads is using inter-pod affinity or anti-affinity. These settings define that pods either *shouldn't* or *should* be scheduled on a node that has an existing matching pod. By default, the Kubernetes scheduler tries to schedule multiple pods in a replica set across nodes. You can define more specific rules around this behavior.
@@ -203,5 +199,3 @@ The distribution of pods across nodes looks like the following example:
 | cache-1    | cache-2    | cache-3    |
 
 Inter-pod affinity and anti-affinity provide a more complex deployment than node selectors or node affinity. With the deployment, you logically isolate resources and control how Kubernetes schedules pods on nodes. 
-
-For a complete example of this web application with Azure Cache for Redis example, see [Co-locate pods on the same node][k8s-pod-affinity].
