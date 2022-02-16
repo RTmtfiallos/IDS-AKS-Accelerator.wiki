@@ -1,16 +1,3 @@
----
-title: Linux performance tools
-titleSuffix: Azure Kubernetes Service
-description: Learn how to use Linux performance tools to troubleshoot and resolve common problems when using Azure Kubernetes Service (AKS).
-services: container-service
-author: alexeldeib
-
-ms.service: container-service
-ms.topic: troubleshooting
-ms.date: 02/10/2020
-ms.author: aleldeib
----
-
 # Linux Performance Troubleshooting
 
 Resource exhaustion on Linux machines is a common issue and can manifest through a wide variety of symptoms. This document provides a high-level overview of the tools available to help diagnose such issues.

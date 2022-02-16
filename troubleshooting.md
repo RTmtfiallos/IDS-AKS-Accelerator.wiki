@@ -1,11 +1,3 @@
----
-title: Troubleshoot common Azure Kubernetes Service problems
-description: Learn how to troubleshoot and resolve common problems when using Azure Kubernetes Service (AKS)
-services: container-service
-ms.topic: troubleshooting
-ms.date: 09/24/2021
----
-
 # AKS troubleshooting
 
 When you create or manage Azure Kubernetes Service (AKS) clusters, you might occasionally come across problems. This article details some common problems and troubleshooting steps.
@@ -74,7 +66,7 @@ AKS has HA control planes that scale vertically according to the number of cores
 
 ## I'm receiving `TCP timeouts`, such as `dial tcp <Node_IP>:10250: i/o timeout`
 
-These timeouts may be related to internal traffic between nodes being blocked. Verify that this traffic is not being blocked, such as by [network security groups](concepts-security.md#azure-network-security-groups) on the subnet for your cluster's nodes.
+These timeouts may be related to internal traffic between nodes being blocked. Verify that this traffic is not being blocked, such as by [network security groups](concepts-security#azure-network-security-groups) on the subnet for your cluster's nodes.
 
 ## I'm trying to enable Kubernetes role-based access control (Kubernetes RBAC) on an existing cluster. How can I do that?
 
