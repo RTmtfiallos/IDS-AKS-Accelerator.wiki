@@ -69,25 +69,23 @@
 
 - [kubectl Cheat Sheet](https://kubernetes.io/docs/reference/kubectl/cheatsheet/)
 - [Tools & Utilities](Setup-Linux-Jumpbox)
-- [Day One Operations](Day-One-Operations)
-- [Day Two Operations](Day-Two-Operations)
 - [Standard Operating Procedures](Standard-Operating-Procedures)
-- Kubernetes Upgrade & Maintenance
+- [Patching and Upgrade guidance](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-upgrade-practices)
 - Troubleshooting
-  - Triage practices
-    - Cluster Health
-    - Node and pod health
-    - Workload deployments
-    - Admission controllers
-    - Container registry connectivity
-  - [Troubleshooting Error Messages](troubleshooting)
+  - [Triage practices](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-practices)
+    - [Cluster Health](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-cluster-health)
+    - [Node and pod health](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-node-health)
+    - [Workload deployments](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-deployment)
+    - [Admission controllers](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-controllers)
+    - [Container registry connectivity](https://docs.microsoft.com/en-us/azure/architecture/operator-guides/aks/aks-triage-container-registry)
+  - [Common Issues](troubleshooting)
   - [Troubleshooting Linux Performance](troubleshoot-linux)
   - [Connect with SSH to AKS cluster nodes for maintenance or troubleshooting](ssh)
-  - [AKS- Periscope](https://github.com/RTmtfiallos/aks-periscope)
+  - [AKS - Periscope](https://github.com/RTmtfiallos/aks-periscope)
   - [View the kubelet logs](kubelet-logs)
   - [View the Kubernetes master node logs](monitor-aks-reference)
 - Cluster health and metrics
   - [Configure Monitoring](monitor-aks)
-  - Monitoring & Alerting
+  - [Monitoring AKS with Azure Monitoring](https://docs.microsoft.com/en-us/azure/aks/monitor-aks?bc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Fbread%2Ftoc.json&toc=https%3A%2F%2Fdocs.microsoft.com%2Fen-us%2Fazure%2Farchitecture%2Ftoc.json)
 - Cost management and reporting
 - Recovery
