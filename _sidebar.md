@@ -55,7 +55,7 @@
   <Details><Summary>Click to expand</Summary>
   
   - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/IDS-AKS-Accelerator/helper/public/)
-  - [Bicep & ARM Templates](https://rtmtfiallos.github.io/IDS-AKS-Accelerator/tree/main/bicep)
+  - [Bicep & ARM Templates](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/tree/main/bicep)
   - AKS Deployment
 
   - [Deployment.sh](Deployment.sh)

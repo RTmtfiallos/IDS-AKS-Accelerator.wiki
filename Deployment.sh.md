@@ -1,6 +1,6 @@
 # AKS Deployment
 
-1. Go to the [RT AKS Deploy Helper](https://rtmtfiallos.github.io/ABC-AKS/helper/public/) and configure all options for the AKS environment you want to deploy
+1. Go to the [RT AKS Deploy Helper](https://rtmtfiallos.github.io/IDS-AKS-Accelerator/helper/public/) and configure all options for the AKS environment you want to deploy
 2. Copy everything from the Provision Environment (CLI) tab
 3. Paste into a text file and save it as `deployment.sh`
 4. Open Cloud Shell in the Azure portal (BASH)
