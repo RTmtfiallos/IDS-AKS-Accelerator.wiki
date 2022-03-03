@@ -45,22 +45,22 @@
 
 - #### Non-Functional Requirements
 
-  - [Word Document](https://github.com/RTmtfiallos/ABC-AKS/blob/main/assets/ABC%20Supply%20AKS%20%26%20Dremio%20NFR%20Requirements_20210301_v1.4.docx)
+  - [Word Document](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/blob/main/assets/AKS-NFR%20Example.docx)
 - #### Environment/Visio Diagrams
 
-  - [Development Environment](https://github.com/RTmtfiallos/ABC-AKS/blob/main/assets/ABCDS-AKS-Dremio_v3.vsd)
+  - [Development Environment](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/blob/main/assets/AKS.vsd)
   - Production Environment
 
 ### AKS Configuration & Deployment
   <Details><Summary>Click to expand</Summary>
   
-  - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/ABC-AKS/helper/public/)
-  - [Bicep & ARM Templates](https://github.com/RTmtfiallos/ABC-AKS/tree/main/bicep)
+  - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/IDS-AKS-Accelerator/helper/public/)
+  - [Bicep & ARM Templates](https://rtmtfiallos.github.io/IDS-AKS-Accelerator/tree/main/bicep)
   - AKS Deployment
 
   - [Deployment.sh](Deployment.sh)
   - [ACR Related Post Deployment Tasks
-    ](https://github.com/RTmtfiallos/ABC-AKS/wiki/ACR-Related-Post-Deployment-Tasks)
+    ](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/wiki/ACR-Related-Post-Deployment-Tasks)
   - [Post Deployment Tasks](Post-deploy-tasks)
   - [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
   - [Enable system assigned managed identity during creation of a VM](Enable-system-assigned-managed-identity-during-creation-of-a-VM)
@@ -70,15 +70,15 @@
   - [Application Gateway Documentation](https://docs.microsoft.com/en-us/azure/application-gateway/)
 </Details>
 
-### Dremio Deployment
+### Big Data Example Application Deployment
   <Details><Summary>Click to expand</Summary>
   
-  - [Installing Dremio on Kubernetes](Installing-Dremio-on-Kubernetes)
+  - [Installing Example Application on Kubernetes](Installing-Dremio-on-Kubernetes)
   - [Apply Ingress Controllers](Apply-Ingress-Controllers)
   - [Configure External & Internal DNS](Configure-External-&-Internal-DNS)
   - [Validate App Gateway & WAF2](Validate-App-Gateway-&-WAF2)
   - [Validate NGINX Apache Arrow Flight](Validate-NGINX-Apache-Arrow-Flight)
-  - [Validate Dremio UI](Validate-Dremio-UI)
+  - [Validate Example Application UI](Validate-Dremio-UI)
 </Details>
 
 ### AKS Operations
