@@ -56,18 +56,18 @@
   
   - [RT-AKS Deploy helper / Wizard](https://rtmtfiallos.github.io/IDS-AKS-Accelerator/helper/public/)
   - [Bicep & ARM Templates](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/tree/main/bicep)
-  - AKS Deployment
+  - AKS Deployment  
 
-  - [Deployment.sh](Deployment.sh)
-  - [ACR Related Post Deployment Tasks
-    ](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/wiki/ACR-Related-Post-Deployment-Tasks)
-  - [Post Deployment Tasks](Post-deploy-tasks)
-  - [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
-  - [Enable system assigned managed identity during creation of a VM](Enable-system-assigned-managed-identity-during-creation-of-a-VM)
-  - Review Security Baselines & Rules
-  - Configure MS Defender
-  - [AKS App Gateway Ingress Annotations](https://azure.github.io/application-gateway-kubernetes-ingress/annotations/)
-  - [Application Gateway Documentation](https://docs.microsoft.com/en-us/azure/application-gateway/)
+    - [Deployment.sh](Deployment.sh)
+    - [ACR Related Post Deployment Tasks
+      ](https://github.com/RTmtfiallos/IDS-AKS-Accelerator/wiki/ACR-Related-Post-Deployment-Tasks)
+    - [Post Deployment Tasks](Post-deploy-tasks)
+    - [Configure Bastion Linux Jump box](Setup-Linux-Jumpbox)
+    - [Enable system assigned managed identity during creation of a VM](Enable-system-assigned-managed-identity-during-creation-of-a-VM)
+    - Review Security Baselines & Rules
+    - Configure MS Defender
+    - [AKS App Gateway Ingress Annotations](https://azure.github.io/application-gateway-kubernetes-ingress/annotations/)
+    - [Application Gateway Documentation](https://docs.microsoft.com/en-us/azure/application-gateway/)
 </Details>
 
 ### Big Data Example Application Deployment
