@@ -4,10 +4,9 @@
 
 ## Configure client firewall rules for MCR
 
-I f you need to access Microsoft Container Registry (MCR) from behind a firewall, see the guidance to configure [MCR client firewall rules](https://github.com/microsoft/containerregistry/blob/master/client-firewall-rules.md). MCR is the primary registry for all Microsoft-published docker images, such as Windows Server images.
+If you need to access Microsoft Container Registry (MCR) from behind a firewall, see the guidance to configure [MCR client firewall rules](https://github.com/microsoft/containerregistry/blob/master/client-firewall-rules.md). MCR is the primary registry for all Microsoft-published docker images, such as Windows Server images.
 
 + Learn more about [security groups](https://docs.microsoft.com/en-us/azure/virtual-network/network-security-groups-overview) in an Azure virtual network
-
 + Learn more about setting up [Private Link](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-private-link) for a container registry
 
 ## Restrict access to a container registry using a service endpoint in an Azure virtual network
@@ -18,24 +17,18 @@ I f you need to access Microsoft Container Registry (MCR) from behind a firewall
 ## Prerequisites
 
 + To use the Azure CLI steps in this article, Azure CLI version 2.0.58 or later is required. If you need to install or upgrade, see [Install Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli).
-
 + If you don't already have a container registry, create one (Premium tier required) and push a sample image such as `hello-world` from Docker Hub. For example, use the [Azure portal](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-portal) or the [Azure CLI](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-get-started-azure-cli) to create a registry.
-
 + If you want to restrict registry access using a service endpoint in a different Azure subscription, register the resource provider for Azure Container Registry in that subscription. For example:
-  
+
   Azure CLICopy
-  
+
   ```
   az account set --subscription <Name or ID of subscription of virtual network>
-  
+
   az provider register --namespace Microsoft.ContainerRegistry
   ```
 
-## [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#create-a-docker-enabled-virtual-machine)Create a Docker-enabled virtual machine
-
-
-
-
+## [Create a Docker-enabled virtual machine](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#create-a-docker-enabled-virtual-machine)
 
 For test purposes, use a Docker-enabled Ubuntu VM to access an Azure container registry. To use Azure Active Directory authentication to the registry, also install the [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli) on the VM. If you already have an Azure virtual machine, skip this creation step.
 
@@ -59,7 +52,7 @@ az vm create \  --resource-group $RESOURCE_GROUP \  --name $VM_NAME \  --image U
 
 It takes a few minutes for the VM to be created. When the command completes, take note of the `publicIpAddress` displayed by the Azure CLI. Use this address to make SSH connections to the VM.
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#install-docker-on-the-vm)Install Docker on the VM
+### [Install Docker on the VM](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#install-docker-on-the-vm)
 
 After the VM is running, make an SSH connection to the VM. Replace *publicIpAddress* with the public IP address of your VM.
 
@@ -95,7 +88,7 @@ This message shows that your installation appears to be working correctly.
 [...]
 ```
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#install-the-azure-cli)Install the Azure CLI
+### [Install the Azure CLI](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#install-the-azure-cli)
 
 Follow the steps in [Install Azure CLI with apt](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli-apt) to install the Azure CLI on your Ubuntu virtual machine. For example:
 
@@ -107,11 +100,11 @@ curl -sL https://aka.ms/InstallAzureCLIDeb | sudo bash
 
 Exit the SSH connection.
 
-## [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#configure-network-access-for-registry)Configure network access for registry
+## [Configure network access for registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#configure-network-access-for-registry)
 
 In this section, configure your container registry to allow access from a subnet in an Azure virtual network. Steps are provided using the Azure CLI.
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#add-a-service-endpoint-to-a-subnet)Add a service endpoint to a subnet
+### [Add a service endpoint to a subnet](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#add-a-service-endpoint-to-a-subnet)
 
 When you create a VM, Azure by default creates a virtual network in the same resource group. The name of the virtual network is based on the name of the virtual machine. For example, if you name your virtual machine *myDockerVM*, the default virtual network name is *myDockerVMVNET*, with a subnet named *myDockerVMSubnet*. Verify this by using the [az network vnet list](https://docs.microsoft.com/en-us/cli/azure/network/vnet/#az_network_vnet_list) command:
 
@@ -154,7 +147,7 @@ Copy
 /subscriptions/xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/resourceGroups/myResourceGroup/providers/Microsoft.Network/virtualNetworks/myDockerVMVNET/subnets/myDockerVMSubnet
 ```
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#change-default-network-access-to-registry)Change default network access to registry
+### [Change default network access to registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#change-default-network-access-to-registry)
 
 By default, an Azure container registry allows connections from hosts on any network. To limit access to a selected network, change the default action to deny access. Substitute the name of your registry in the following [az acr update](https://docs.microsoft.com/en-us/cli/azure/acr#az_acr_update) command:
 
@@ -164,7 +157,7 @@ Azure CLICopy
 az acr update --name myContainerRegistry --default-action Deny
 ```
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#add-network-rule-to-registry)Add network rule to registry
+### [Add network rule to registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#add-network-rule-to-registry)
 
 Use the [az acr network-rule add](https://docs.microsoft.com/en-us/cli/azure/acr/network-rule/#az_acr_network_rule_add) command to add a network rule to your registry that allows access from the VM's subnet. Substitute the container registry's name and the resource ID of the subnet in the following command:
 
@@ -174,7 +167,7 @@ Azure CLICopy
 az acr network-rule add \  --name mycontainerregistry \  --subnet <subnet-resource-id>
 ```
 
-## [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#verify-access-to-the-registry)Verify access to the registry
+## [Verify access to the registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#verify-access-to-the-registry)
 
 After waiting a few minutes for the configuration to update, verify that the VM can access the container registry. Make an SSH connection to your VM, and run the [az acr login](https://docs.microsoft.com/en-us/cli/azure/acr#az_acr_login) command to login to your registry.
 
@@ -202,11 +195,11 @@ ConsoleCopy
 Error response from daemon: login attempt to https://xxxxxxx.azurecr.io/v2/ failed with status: 403 Forbidden
 ```
 
-## [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#restore-default-registry-access)Restore default registry access
+## [Restore default registry access](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#restore-default-registry-access)
 
 To restore the registry to allow access by default, remove any network rules that are configured. Then set the default action to allow access.
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#remove-network-rules)Remove network rules
+### [Remove network rules](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#remove-network-rules)
 
 To see a list of network rules configured for your registry, run the following [az acr network-rule list](https://docs.microsoft.com/en-us/cli/azure/acr/network-rule/#az_acr_network_rule_list) command:
 
@@ -226,7 +219,7 @@ Azure CLICopy
 az acr network-rule remove \  --name mycontainerregistry \  --subnet /subscriptions/ \  xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx/resourceGroups/myResourceGroup/providers/Microsoft.Network/virtualNetworks/myDockerVMVNET/subnets/myDockerVMSubnet
 ```
 
-### [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#allow-access)Allow access
+### [Allow access](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#allow-access)
 
 Substitute the name of your registry in the following [az acr update](https://docs.microsoft.com/en-us/cli/azure/acr#az_acr_update) command:
 
@@ -236,7 +229,7 @@ Azure CLICopy
 az acr update --name myContainerRegistry --default-action Allow
 ```
 
-## [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#clean-up-resources)Clean up resources
+## [Clean up resources](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#clean-up-resources)
 
 If you created all the Azure resources in the same resource group and no longer need them, you can optionally delete the resources by using a single [az group delete](https://docs.microsoft.com/en-us/cli/azure/group) command:
 
@@ -246,7 +239,7 @@ Azure CLICopy
 az group delete --name myResourceGroup
 ```
 
-## [](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#next-steps)Next steps
+## [Next steps](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-vnet#next-steps)
 
 + To restrict access to a registry using a private endpoint in a virtual network, see [Configure Azure Private Link for an Azure container registry](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-private-link).
 + If you need to set up registry access rules from behind a client firewall, see [Configure rules to access an Azure container registry behind a firewall](https://docs.microsoft.com/en-us/azure/container-registry/container-registry-firewall-access-rules).
