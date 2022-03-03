@@ -4,7 +4,6 @@ As you create and manage clusters in Azure Kubernetes Service (AKS), your applic
 
 This best practices article focuses on storage considerations for cluster operators. In this article, you learn:
 
-> [!div class="checklist"]
 > * What types of storage are available.
 > * How to correctly size AKS nodes for storage performance.
 > * Differences between dynamic and static provisioning of volumes.
